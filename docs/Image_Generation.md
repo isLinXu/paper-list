@@ -2,9 +2,9 @@
 
 Lane: **Generative Layer**
 
-Total papers: **4413**
+Total papers: **4430**
 
-Latest archive month: **2026-11** (17 papers)
+Latest archive month: **2026-12** (19 papers)
 
 Topic neighbors: [← Optical Flow](Optical_Flow.md) · [Diffusion Models →](Diffusion_Models.md)
 
@@ -14,7 +14,8 @@ This page is the monthly archive hub for **Image Generation**. Start with the la
 
 ## Monthly Archives
 
-- [2026-11](Image_Generation/2026-11.md) (17 papers)
+- [2026-12](Image_Generation/2026-12.md) (19 papers)
+- [2026-11](Image_Generation/2026-11.md) (15 papers)
 - [2026-04](Image_Generation/2026-04.md) (169 papers)
 - [2026-03](Image_Generation/2026-03.md) (288 papers)
 - [2026-02](Image_Generation/2026-02.md) (273 papers)
