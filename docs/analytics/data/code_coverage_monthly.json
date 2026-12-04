@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI Safety",
-    "date": "2026-12",
-    "total": 91,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
     "topic": "Action Recognition",
     "date": "2024-02",
     "total": 11,
@@ -198,7 +191,7 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12",
-    "total": 14,
+    "total": 13,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -392,13 +385,6 @@
     "code_coverage": 0.0
   },
   {
-    "topic": "Anomaly Detection",
-    "date": "2026-12",
-    "total": 1,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
     "topic": "Audio Processing",
     "date": "2024-02",
     "total": 14,
@@ -577,13 +563,6 @@
     "topic": "Audio Processing",
     "date": "2026-04",
     "total": 15,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Audio Processing",
-    "date": "2026-12",
-    "total": 39,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -779,7 +758,7 @@
   {
     "topic": "Classification",
     "date": "2026-12",
-    "total": 13,
+    "total": 9,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -975,7 +954,7 @@
   {
     "topic": "Depth Estimation",
     "date": "2026-12",
-    "total": 8,
+    "total": 6,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -989,7 +968,7 @@
   {
     "topic": "Diffusion Models",
     "date": "2026-12",
-    "total": 75,
+    "total": 71,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1178,7 +1157,7 @@
   {
     "topic": "Graph Neural Networks",
     "date": "2026-12",
-    "total": 5,
+    "total": 7,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1568,16 +1547,16 @@
     "code_coverage": 0.0
   },
   {
-    "topic": "Latent Space LLM",
-    "date": "2026-04",
-    "total": 40,
+    "topic": "LLM",
+    "date": "2026-12",
+    "total": 87,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Latent Space LLM",
-    "date": "2026-12",
-    "total": 75,
+    "date": "2026-04",
+    "total": 40,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1773,7 +1752,7 @@
   {
     "topic": "Multimodal",
     "date": "2026-12",
-    "total": 84,
+    "total": 67,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1787,7 +1766,7 @@
   {
     "topic": "Neural Rendering",
     "date": "2026-12",
-    "total": 22,
+    "total": 24,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1976,7 +1955,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "total": 14,
+    "total": 12,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2166,6 +2145,13 @@
     "topic": "Object Tracking",
     "date": "2026-04",
     "total": 72,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "Object Tracking",
+    "date": "2026-12",
+    "total": 26,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2361,7 +2347,7 @@
   {
     "topic": "Optical Flow",
     "date": "2026-12",
-    "total": 5,
+    "total": 4,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2557,7 +2543,7 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "total": 4,
+    "total": 10,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2742,13 +2728,6 @@
     "total": 185,
     "code_covered": 4,
     "code_coverage": 0.0216
-  },
-  {
-    "topic": "Reinforcement Learning",
-    "date": "2026-12",
-    "total": 75,
-    "code_covered": 0,
-    "code_coverage": 0.0
   },
   {
     "topic": "Scene Understanding",
@@ -2942,7 +2921,7 @@
   {
     "topic": "Scene Understanding",
     "date": "2026-12",
-    "total": 15,
+    "total": 12,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -3131,7 +3110,7 @@
   {
     "topic": "Time Series & Anomaly",
     "date": "2026-12",
-    "total": 28,
+    "total": 18,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -3327,7 +3306,14 @@
   {
     "topic": "Video Understanding",
     "date": "2026-12",
-    "total": 55,
+    "total": 49,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "World Models",
+    "date": "2026-12",
+    "total": 70,
     "code_covered": 0,
     "code_coverage": 0.0
   }

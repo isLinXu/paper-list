@@ -2,9 +2,9 @@
 
 Lane: **Data Sciences**
 
-Total papers: **28**
+Total papers: **18**
 
-Latest archive month: **2026-12** (28 papers)
+Latest archive month: **2026-12** (18 papers)
 
 Topic neighbors: [← Graph Neural Networks](Graph_Neural_Networks.md) · [Scene Understanding →](Scene_Understanding.md)
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **Time Series & Anomaly**. Start with t
 
 ## Monthly Archives
 
-- [2026-12](Time_Series_&_Anomaly/2026-12.md) (28 papers)
+- [2026-12](Time_Series_&_Anomaly/2026-12.md) (18 papers)
 
 <p align=right>(<a href=index.md>back to main</a>)</p>
 

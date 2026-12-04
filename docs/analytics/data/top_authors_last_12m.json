@@ -1,17 +1,17 @@
 [
   {
-    "author": "Haoyu Wang",
-    "count": 10,
-    "rank": 1
-  },
-  {
     "author": "Yu Li",
     "count": 9,
-    "rank": 2
+    "rank": 1
   },
   {
     "author": "Yu Wang",
     "count": 9,
+    "rank": 2
+  },
+  {
+    "author": "Yi Zhang",
+    "count": 8,
     "rank": 3
   },
   {
@@ -25,77 +25,77 @@
     "rank": 5
   },
   {
-    "author": "Tao Liu",
-    "count": 7,
+    "author": "Haoyu Wang",
+    "count": 8,
     "rank": 6
   },
   {
-    "author": "Yi Zhang",
+    "author": "Tao Liu",
     "count": 7,
     "rank": 7
   },
   {
-    "author": "Yuan Gao",
+    "author": "Sijia Chen",
     "count": 7,
     "rank": 8
   },
   {
-    "author": "Sijia Chen",
+    "author": "Hao Li",
     "count": 7,
     "rank": 9
   },
   {
-    "author": "Hao Li",
+    "author": "Yingru Li",
     "count": 7,
     "rank": 10
   },
   {
-    "author": "Yingru Li",
+    "author": "Unggi Lee",
     "count": 7,
     "rank": 11
   },
   {
-    "author": "Unggi Lee",
+    "author": "Zhipeng Zhang",
     "count": 7,
     "rank": 12
   },
   {
-    "author": "Zhipeng Zhang",
+    "author": "Saeid Jamshidi",
     "count": 7,
     "rank": 13
   },
   {
-    "author": "Saeid Jamshidi",
+    "author": "Liang Zhu",
     "count": 7,
     "rank": 14
   },
   {
-    "author": "Liang Zhu",
+    "author": "Li Sun",
     "count": 7,
     "rank": 15
   },
   {
-    "author": "Li Sun",
-    "count": 7,
-    "rank": 16
-  },
-  {
     "author": "Markus Gross",
     "count": 6,
-    "rank": 17
+    "rank": 16
   },
   {
     "author": "Xiaojie Gu",
     "count": 6,
-    "rank": 18
+    "rank": 17
   },
   {
     "author": "Yuxuan Li",
     "count": 6,
-    "rank": 19
+    "rank": 18
   },
   {
     "author": "Lei Wang",
+    "count": 6,
+    "rank": 19
+  },
+  {
+    "author": "Hao Chen",
     "count": 6,
     "rank": 20
   }

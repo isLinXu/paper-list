@@ -1,102 +1,102 @@
 [
   {
     "topic": "LLM",
-    "count": 4945,
+    "count": 4951,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 3418,
+    "count": 3374,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2562,
+    "count": 2445,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1261,
+    "count": 1252,
     "rank": 4
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 647,
+    "count": 636,
     "rank": 5
   },
   {
     "topic": "Anomaly Detection",
-    "count": 590,
+    "count": 584,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 547,
+    "count": 539,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 482,
+    "count": 471,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 463,
+    "count": 459,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 407,
+    "count": 366,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 295,
+    "count": 297,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 246,
+    "count": 240,
     "rank": 12
   },
   {
     "topic": "Diffusion Models",
-    "count": 241,
+    "count": 237,
     "rank": 13
   },
   {
     "topic": "Multimodal",
-    "count": 228,
+    "count": 208,
     "rank": 14
   },
   {
     "topic": "Action Recognition",
-    "count": 192,
+    "count": 188,
     "rank": 15
   },
   {
     "topic": "Depth Estimation",
-    "count": 190,
+    "count": 187,
     "rank": 16
   },
   {
-    "topic": "Video Understanding",
-    "count": 173,
+    "topic": "Object Tracking",
+    "count": 174,
     "rank": 17
   },
   {
-    "topic": "Object Tracking",
-    "count": 150,
+    "topic": "Video Understanding",
+    "count": 167,
     "rank": 18
   },
   {
-    "topic": "Latent Space LLM",
-    "count": 115,
+    "topic": "Optical Flow",
+    "count": 111,
     "rank": 19
   },
   {
-    "topic": "Optical Flow",
-    "count": 114,
+    "topic": "Neural Rendering",
+    "count": 93,
     "rank": 20
   }
 ]

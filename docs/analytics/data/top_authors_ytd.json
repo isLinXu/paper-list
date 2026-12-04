@@ -40,62 +40,62 @@
     "rank": 8
   },
   {
-    "author": "Haoyu Wang",
+    "author": "Liang Zhu",
     "count": 7,
     "rank": 9
   },
   {
-    "author": "Liang Zhu",
+    "author": "Li Sun",
     "count": 7,
     "rank": 10
   },
   {
-    "author": "Li Sun",
-    "count": 7,
-    "rank": 11
-  },
-  {
     "author": "Xiaojie Gu",
     "count": 6,
-    "rank": 12
+    "rank": 11
   },
   {
     "author": "Yuxuan Li",
     "count": 6,
-    "rank": 13
-  },
-  {
-    "author": "Yuan Gao",
-    "count": 6,
-    "rank": 14
+    "rank": 12
   },
   {
     "author": "Shuai Wang",
     "count": 6,
-    "rank": 15
+    "rank": 13
   },
   {
     "author": "Yichuan Ma",
     "count": 6,
-    "rank": 16
+    "rank": 14
   },
   {
     "author": "Wei Zhu",
     "count": 6,
-    "rank": 17
-  },
-  {
-    "author": "Sergio Burdisso",
-    "count": 6,
-    "rank": 18
+    "rank": 15
   },
   {
     "author": "Jie Cao",
     "count": 6,
-    "rank": 19
+    "rank": 16
   },
   {
     "author": "Teerapong Panboonyuen",
+    "count": 5,
+    "rank": 17
+  },
+  {
+    "author": "Markus Gross",
+    "count": 5,
+    "rank": 18
+  },
+  {
+    "author": "John J. Han",
+    "count": 5,
+    "rank": 19
+  },
+  {
+    "author": "Jiaxin Zhang",
     "count": 5,
     "rank": 20
   }

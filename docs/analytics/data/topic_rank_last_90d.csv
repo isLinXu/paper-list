@@ -1,21 +1,19 @@
 topic,count,rank
-AI Safety,91,1
-Multimodal,84,2
-Reinforcement Learning,75,3
-Latent Space LLM,75,4
-Diffusion Models,75,5
-Video Understanding,55,6
-Audio Processing,39,7
-Image Generation,37,8
-Time Series & Anomaly,28,9
-Neural Rendering,22,10
-Semantic Segmentation,15,11
-Scene Understanding,15,12
-Object Detection,14,13
-Action Recognition,14,14
-Classification,13,15
-Depth Estimation,8,16
-Optical Flow,5,17
-Graph Neural Networks,5,18
-Pose Estimation,4,19
-Anomaly Detection,1,20
+LLM,87,1
+Diffusion Models,71,2
+World Models,70,3
+Multimodal,67,4
+Video Understanding,49,5
+Image Generation,37,6
+Object Tracking,26,7
+Neural Rendering,24,8
+Time Series & Anomaly,18,9
+Semantic Segmentation,15,10
+Action Recognition,13,11
+Object Detection,12,12
+Scene Understanding,12,13
+Pose Estimation,10,14
+Classification,9,15
+Graph Neural Networks,7,16
+Depth Estimation,6,17
+Optical Flow,4,18
