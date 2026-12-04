@@ -2,7 +2,7 @@
 
 Lane: **Vision Systems**
 
-Total papers: **2902**
+Total papers: **2901**
 
 Latest archive month: **2026-12** (1 papers)
 
@@ -15,7 +15,6 @@ This page is the monthly archive hub for **Anomaly Detection**. Start with the l
 ## Monthly Archives
 
 - [2026-12](Anomaly_Detection/2026-12.md) (1 papers)
-- [2026-11](Anomaly_Detection/2026-11.md) (1 papers)
 - [2026-04](Anomaly_Detection/2026-04.md) (33 papers)
 - [2026-03](Anomaly_Detection/2026-03.md) (171 papers)
 - [2026-02](Anomaly_Detection/2026-02.md) (100 papers)

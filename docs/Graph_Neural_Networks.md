@@ -2,9 +2,9 @@
 
 Lane: **Data Sciences**
 
-Total papers: **3612**
+Total papers: **3610**
 
-Latest archive month: **2026-12** (1 papers)
+Latest archive month: **2026-12** (5 papers)
 
 Topic neighbors: [← Audio Processing](Audio_Processing.md) · [Time Series & Anomaly →](Time_Series_&_Anomaly.md)
 
@@ -14,8 +14,7 @@ This page is the monthly archive hub for **Graph Neural Networks**. Start with t
 
 ## Monthly Archives
 
-- [2026-12](Graph_Neural_Networks/2026-12.md) (1 papers)
-- [2026-11](Graph_Neural_Networks/2026-11.md) (6 papers)
+- [2026-12](Graph_Neural_Networks/2026-12.md) (5 papers)
 - [2026-04](Graph_Neural_Networks/2026-04.md) (33 papers)
 - [2026-03](Graph_Neural_Networks/2026-03.md) (167 papers)
 - [2026-02](Graph_Neural_Networks/2026-02.md) (99 papers)

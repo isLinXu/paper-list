@@ -2,7 +2,12 @@
   {
     "topic": "AI Safety",
     "date": "2026-12-01",
-    "count": 80
+    "count": 4
+  },
+  {
+    "topic": "AI Safety",
+    "date": "2026-12-02",
+    "count": 87
   },
   {
     "topic": "Action Recognition",
@@ -2871,13 +2876,13 @@
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-11-30",
-    "count": 5
+    "date": "2026-12-01",
+    "count": 6
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-01",
-    "count": 6
+    "date": "2026-12-02",
+    "count": 8
   },
   {
     "topic": "Anomaly Detection",
@@ -5996,11 +6001,6 @@
   },
   {
     "topic": "Anomaly Detection",
-    "date": "2026-11-30",
-    "count": 1
-  },
-  {
-    "topic": "Anomaly Detection",
     "date": "2026-12-01",
     "count": 1
   },
@@ -9038,6 +9038,16 @@
     "topic": "Audio Processing",
     "date": "2026-04-09",
     "count": 2
+  },
+  {
+    "topic": "Audio Processing",
+    "date": "2026-12-01",
+    "count": 28
+  },
+  {
+    "topic": "Audio Processing",
+    "date": "2026-12-02",
+    "count": 11
   },
   {
     "topic": "Classification",
@@ -12586,13 +12596,13 @@
   },
   {
     "topic": "Classification",
-    "date": "2026-11-30",
-    "count": 10
+    "date": "2026-12-01",
+    "count": 9
   },
   {
     "topic": "Classification",
-    "date": "2026-12-01",
-    "count": 8
+    "date": "2026-12-02",
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
@@ -15471,13 +15481,13 @@
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-11-30",
-    "count": 3
+    "date": "2026-12-01",
+    "count": 5
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-01",
-    "count": 5
+    "date": "2026-12-02",
+    "count": 3
   },
   {
     "topic": "Diffusion Models",
@@ -15531,13 +15541,13 @@
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-11-30",
-    "count": 44
+    "date": "2026-12-01",
+    "count": 48
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-12-01",
-    "count": 39
+    "date": "2026-12-02",
+    "count": 27
   },
   {
     "topic": "Graph Neural Networks",
@@ -18396,13 +18406,13 @@
   },
   {
     "topic": "Graph Neural Networks",
-    "date": "2026-11-30",
-    "count": 6
+    "date": "2026-12-01",
+    "count": 2
   },
   {
     "topic": "Graph Neural Networks",
-    "date": "2026-12-01",
-    "count": 1
+    "date": "2026-12-02",
+    "count": 3
   },
   {
     "topic": "Image Generation",
@@ -21186,13 +21196,13 @@
   },
   {
     "topic": "Image Generation",
-    "date": "2026-11-30",
-    "count": 15
+    "date": "2026-12-01",
+    "count": 20
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-01",
-    "count": 19
+    "date": "2026-12-02",
+    "count": 17
   },
   {
     "topic": "LLM",
@@ -23305,11 +23315,6 @@
     "count": 115
   },
   {
-    "topic": "LLM",
-    "date": "2026-12-01",
-    "count": 92
-  },
-  {
     "topic": "Latent Space LLM",
     "date": "2026-04-06",
     "count": 7
@@ -23328,6 +23333,11 @@
     "topic": "Latent Space LLM",
     "date": "2026-04-09",
     "count": 14
+  },
+  {
+    "topic": "Latent Space LLM",
+    "date": "2026-12-02",
+    "count": 75
   },
   {
     "topic": "Multimodal",
@@ -25766,13 +25776,13 @@
   },
   {
     "topic": "Multimodal",
-    "date": "2026-11-30",
-    "count": 25
+    "date": "2026-12-01",
+    "count": 43
   },
   {
     "topic": "Multimodal",
-    "date": "2026-12-01",
-    "count": 51
+    "date": "2026-12-02",
+    "count": 41
   },
   {
     "topic": "Neural Rendering",
@@ -25836,13 +25846,13 @@
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-11-30",
-    "count": 9
+    "date": "2026-12-01",
+    "count": 11
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-01",
-    "count": 9
+    "date": "2026-12-02",
+    "count": 11
   },
   {
     "topic": "Object Detection",
@@ -28976,13 +28986,13 @@
   },
   {
     "topic": "Object Detection",
-    "date": "2026-11-30",
-    "count": 8
+    "date": "2026-12-01",
+    "count": 9
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-01",
-    "count": 8
+    "date": "2026-12-02",
+    "count": 5
   },
   {
     "topic": "Object Tracking",
@@ -31338,16 +31348,6 @@
     "topic": "Object Tracking",
     "date": "2026-04-30",
     "count": 5
-  },
-  {
-    "topic": "Object Tracking",
-    "date": "2026-11-30",
-    "count": 9
-  },
-  {
-    "topic": "Object Tracking",
-    "date": "2026-12-01",
-    "count": 14
   },
   {
     "topic": "Optical Flow",
@@ -33731,12 +33731,12 @@
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-11-30",
-    "count": 4
+    "date": "2026-12-01",
+    "count": 3
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 2
   },
   {
@@ -37101,12 +37101,12 @@
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 2
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "count": 2
   },
   {
@@ -39323,6 +39323,16 @@
     "topic": "Reinforcement Learning",
     "date": "2026-04-09",
     "count": 41
+  },
+  {
+    "topic": "Reinforcement Learning",
+    "date": "2026-12-01",
+    "count": 32
+  },
+  {
+    "topic": "Reinforcement Learning",
+    "date": "2026-12-02",
+    "count": 43
   },
   {
     "topic": "Scene Understanding",
@@ -42246,13 +42256,13 @@
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "count": 12
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-01",
-    "count": 11
+    "date": "2026-12-02",
+    "count": 3
   },
   {
     "topic": "Semantic Segmentation",
@@ -45456,23 +45466,23 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-11-30",
-    "count": 8
+    "date": "2026-12-01",
+    "count": 10
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-01",
-    "count": 8
-  },
-  {
-    "topic": "Time Series & Anomaly",
-    "date": "2026-11-30",
-    "count": 20
+    "date": "2026-12-02",
+    "count": 5
   },
   {
     "topic": "Time Series & Anomaly",
     "date": "2026-12-01",
-    "count": 12
+    "count": 19
+  },
+  {
+    "topic": "Time Series & Anomaly",
+    "date": "2026-12-02",
+    "count": 9
   },
   {
     "topic": "Transfer Learning",
@@ -48221,12 +48231,12 @@
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-11-30",
-    "count": 26
+    "date": "2026-12-01",
+    "count": 35
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-12-01",
-    "count": 30
+    "date": "2026-12-02",
+    "count": 20
   }
 ]

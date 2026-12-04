@@ -2,9 +2,9 @@
 
 Lane: **Spatial AI**
 
-Total papers: **87**
+Total papers: **91**
 
-Latest archive month: **2026-12** (9 papers)
+Latest archive month: **2026-12** (22 papers)
 
 Topic neighbors: [← Multimodal](Multimodal.md) · [Reinforcement Learning →](Reinforcement_Learning.md)
 
@@ -14,8 +14,7 @@ This page is the monthly archive hub for **Neural Rendering**. Start with the la
 
 ## Monthly Archives
 
-- [2026-12](Neural_Rendering/2026-12.md) (9 papers)
-- [2026-11](Neural_Rendering/2026-11.md) (9 papers)
+- [2026-12](Neural_Rendering/2026-12.md) (22 papers)
 - [2026-04](Neural_Rendering/2026-04.md) (69 papers)
 
 <p align=right>(<a href=index.md>back to main</a>)</p>
