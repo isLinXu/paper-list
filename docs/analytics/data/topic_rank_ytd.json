@@ -1,7 +1,7 @@
 [
   {
     "topic": "LLM",
-    "count": 4013,
+    "count": 3926,
     "rank": 1
   },
   {
@@ -16,7 +16,7 @@
   },
   {
     "topic": "Image Generation",
-    "count": 994,
+    "count": 977,
     "rank": 4
   },
   {
@@ -26,77 +26,77 @@
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 462,
+    "count": 460,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 436,
+    "count": 430,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 398,
+    "count": 393,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 384,
+    "count": 377,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 329,
+    "count": 317,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 232,
+    "count": 225,
     "rank": 11
   },
   {
-    "topic": "Diffusion Models",
-    "count": 209,
+    "topic": "Scene Understanding",
+    "count": 186,
     "rank": 12
   },
   {
-    "topic": "Scene Understanding",
-    "count": 195,
+    "topic": "Diffusion Models",
+    "count": 166,
     "rank": 13
   },
   {
     "topic": "Depth Estimation",
-    "count": 148,
+    "count": 146,
     "rank": 14
   },
   {
-    "topic": "Multimodal",
-    "count": 147,
+    "topic": "Action Recognition",
+    "count": 134,
     "rank": 15
   },
   {
-    "topic": "Video Understanding",
-    "count": 145,
+    "topic": "Object Tracking",
+    "count": 128,
     "rank": 16
   },
   {
-    "topic": "Action Recognition",
-    "count": 139,
+    "topic": "Video Understanding",
+    "count": 118,
     "rank": 17
   },
   {
-    "topic": "Object Tracking",
-    "count": 137,
+    "topic": "Multimodal",
+    "count": 109,
     "rank": 18
   },
   {
-    "topic": "AI Safety",
-    "count": 82,
+    "topic": "Optical Flow",
+    "count": 78,
     "rank": 19
   },
   {
-    "topic": "Optical Flow",
-    "count": 80,
+    "topic": "Neural Rendering",
+    "count": 69,
     "rank": 20
   }
 ]
