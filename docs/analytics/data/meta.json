@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:12:43+00:00",
+  "generated_at": "2026-12-08T10:10:23+00:00",
   "topics": [
     "Action Recognition",
     "Anomaly Detection",
@@ -21,10 +21,11 @@
     "Scene Understanding",
     "Semantic Segmentation",
     "Transfer Learning",
-    "Video Understanding"
+    "Video Understanding",
+    "World Models"
   ],
   "min_date": "2024-02-09",
-  "max_date": "2026-04-30",
+  "max_date": "2026-12-07",
   "granularities": [
     "day",
     "month"
