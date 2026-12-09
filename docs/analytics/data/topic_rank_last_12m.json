@@ -1,22 +1,22 @@
 [
   {
     "topic": "LLM",
-    "count": 4744,
+    "count": 4736,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 3239,
+    "count": 3221,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2341,
+    "count": 2329,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1185,
+    "count": 1188,
     "rank": 4
   },
   {
@@ -26,12 +26,12 @@
   },
   {
     "topic": "Anomaly Detection",
-    "count": 561,
+    "count": 558,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 519,
+    "count": 516,
     "rank": 7
   },
   {
@@ -41,62 +41,62 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 437,
+    "count": 439,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 356,
+    "count": 354,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 276,
+    "count": 279,
     "rank": 11
   },
   {
-    "topic": "Scene Understanding",
-    "count": 228,
+    "topic": "Diffusion Models",
+    "count": 245,
     "rank": 12
   },
   {
-    "topic": "Diffusion Models",
-    "count": 227,
+    "topic": "Scene Understanding",
+    "count": 226,
     "rank": 13
   },
   {
     "topic": "Multimodal",
-    "count": 195,
+    "count": 205,
     "rank": 14
   },
   {
     "topic": "Depth Estimation",
-    "count": 178,
+    "count": 176,
     "rank": 15
   },
   {
-    "topic": "Action Recognition",
-    "count": 165,
+    "topic": "Video Understanding",
+    "count": 169,
     "rank": 16
   },
   {
-    "topic": "Object Tracking",
-    "count": 158,
+    "topic": "Action Recognition",
+    "count": 166,
     "rank": 17
   },
   {
-    "topic": "Video Understanding",
-    "count": 151,
+    "topic": "Object Tracking",
+    "count": 163,
     "rank": 18
   },
   {
     "topic": "Optical Flow",
-    "count": 102,
+    "count": 103,
     "rank": 19
   },
   {
-    "topic": "Neural Rendering",
-    "count": 82,
+    "topic": "AI Safety",
+    "count": 89,
     "rank": 20
   }
 ]
