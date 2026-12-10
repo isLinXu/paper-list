@@ -2,9 +2,9 @@
 
 Lane: **Generative Layer**
 
-Total papers: **245**
+Total papers: **234**
 
-Latest archive month: **2026-12** (79 papers)
+Latest archive month: **2026-12** (68 papers)
 
 Topic neighbors: [← Image Generation](Image_Generation.md) · [LLM →](LLM.md)
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **Diffusion Models**. Start with the la
 
 ## Monthly Archives
 
-- [2026-12](Diffusion_Models/2026-12.md) (79 papers)
+- [2026-12](Diffusion_Models/2026-12.md) (68 papers)
 - [2026-04](Diffusion_Models/2026-04.md) (166 papers)
 
 <p align=right>(<a href=index.md>back to main</a>)</p>
