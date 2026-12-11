@@ -2,9 +2,9 @@
 
 Lane: **Vision Systems**
 
-Total papers: **2684**
+Total papers: **2679**
 
-Latest archive month: **2026-12** (16 papers)
+Latest archive month: **2026-12** (11 papers)
 
 Topic neighbors: [← Object Detection](Object_Detection.md) · [Anomaly Detection →](Anomaly_Detection.md)
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **Semantic Segmentation**. Start with t
 
 ## Monthly Archives
 
-- [2026-12](Semantic_Segmentation/2026-12.md) (16 papers)
+- [2026-12](Semantic_Segmentation/2026-12.md) (11 papers)
 - [2026-04](Semantic_Segmentation/2026-04.md) (99 papers)
 - [2026-03](Semantic_Segmentation/2026-03.md) (112 papers)
 - [2026-02](Semantic_Segmentation/2026-02.md) (81 papers)

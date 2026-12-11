@@ -1,5 +1,10 @@
 [
   {
+    "topic": "AI Safety",
+    "date": "2026-12-10",
+    "count": 87
+  },
+  {
     "topic": "Action Recognition",
     "date": "2024-02-12",
     "count": 1
@@ -2866,13 +2871,13 @@
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-08",
-    "count": 3
+    "date": "2026-12-09",
+    "count": 6
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-09",
-    "count": 5
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Anomaly Detection",
@@ -5988,11 +5993,6 @@
     "topic": "Anomaly Detection",
     "date": "2026-04-09",
     "count": 7
-  },
-  {
-    "topic": "Anomaly Detection",
-    "date": "2026-12-09",
-    "count": 1
   },
   {
     "topic": "Audio Processing",
@@ -12576,13 +12576,13 @@
   },
   {
     "topic": "Classification",
-    "date": "2026-12-08",
-    "count": 6
+    "date": "2026-12-09",
+    "count": 2
   },
   {
     "topic": "Classification",
-    "date": "2026-12-09",
-    "count": 1
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
@@ -15461,13 +15461,13 @@
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-08",
-    "count": 1
+    "date": "2026-12-09",
+    "count": 3
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-09",
-    "count": 3
+    "date": "2026-12-10",
+    "count": 2
   },
   {
     "topic": "Diffusion Models",
@@ -15521,13 +15521,13 @@
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-12-08",
-    "count": 38
+    "date": "2026-12-09",
+    "count": 33
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-12-09",
-    "count": 30
+    "date": "2026-12-10",
+    "count": 36
   },
   {
     "topic": "Graph Neural Networks",
@@ -21166,13 +21166,13 @@
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-08",
-    "count": 18
+    "date": "2026-12-09",
+    "count": 14
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-09",
-    "count": 14
+    "date": "2026-12-10",
+    "count": 8
   },
   {
     "topic": "LLM",
@@ -23286,8 +23286,8 @@
   },
   {
     "topic": "LLM",
-    "date": "2026-12-09",
-    "count": 92
+    "date": "2026-12-10",
+    "count": 94
   },
   {
     "topic": "Latent Space LLM",
@@ -25746,13 +25746,13 @@
   },
   {
     "topic": "Multimodal",
-    "date": "2026-12-08",
-    "count": 38
+    "date": "2026-12-09",
+    "count": 40
   },
   {
     "topic": "Multimodal",
-    "date": "2026-12-09",
-    "count": 41
+    "date": "2026-12-10",
+    "count": 29
   },
   {
     "topic": "Neural Rendering",
@@ -25816,13 +25816,13 @@
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-08",
-    "count": 6
+    "date": "2026-12-09",
+    "count": 7
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-09",
-    "count": 6
+    "date": "2026-12-10",
+    "count": 8
   },
   {
     "topic": "Object Detection",
@@ -28956,13 +28956,13 @@
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "count": 6
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-09",
-    "count": 6
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Object Tracking",
@@ -31321,13 +31321,13 @@
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-08",
-    "count": 14
+    "date": "2026-12-09",
+    "count": 6
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-09",
-    "count": 5
+    "date": "2026-12-10",
+    "count": 6
   },
   {
     "topic": "Optical Flow",
@@ -33711,13 +33711,13 @@
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-08",
-    "count": 4
+    "date": "2026-12-09",
+    "count": 3
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-09",
-    "count": 3
+    "date": "2026-12-10",
+    "count": 1
   },
   {
     "topic": "Pose Estimation",
@@ -37081,13 +37081,13 @@
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-08",
-    "count": 4
+    "date": "2026-12-09",
+    "count": 2
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-09",
-    "count": 1
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Reinforcement Learning",
@@ -42226,12 +42226,12 @@
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-08",
-    "count": 6
+    "date": "2026-12-09",
+    "count": 7
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "count": 7
   },
   {
@@ -45436,13 +45436,13 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-08",
-    "count": 10
+    "date": "2026-12-09",
+    "count": 7
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-09",
-    "count": 6
+    "date": "2026-12-10",
+    "count": 4
   },
   {
     "topic": "Transfer Learning",
@@ -48191,12 +48191,22 @@
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-12-08",
-    "count": 22
+    "date": "2026-12-09",
+    "count": 14
   },
   {
     "topic": "Video Understanding",
+    "date": "2026-12-10",
+    "count": 23
+  },
+  {
+    "topic": "World Models",
     "date": "2026-12-09",
-    "count": 13
+    "count": 19
+  },
+  {
+    "topic": "World Models",
+    "date": "2026-12-10",
+    "count": 48
   }
 ]

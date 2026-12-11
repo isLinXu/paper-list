@@ -2,9 +2,9 @@
 
 Lane: **Generative Layer**
 
-Total papers: **1028**
+Total papers: **1018**
 
-Latest archive month: **2026-12** (79 papers)
+Latest archive month: **2026-12** (69 papers)
 
 Topic neighbors: [← Latent Space LLM](Latent_Space_LLM.md) · [Neural Rendering →](Neural_Rendering.md)
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **Multimodal**. Start with the latest m
 
 ## Monthly Archives
 
-- [2026-12](Multimodal/2026-12.md) (79 papers)
+- [2026-12](Multimodal/2026-12.md) (69 papers)
 - [2026-04](Multimodal/2026-04.md) (7 papers)
 - [2026-03](Multimodal/2026-03.md) (54 papers)
 - [2026-02](Multimodal/2026-02.md) (8 papers)
