@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-12-11T13:41:43+00:00",
+  "generated_at": "2026-12-12T14:04:55+00:00",
   "topics": [
-    "AI Safety",
     "Action Recognition",
     "Anomaly Detection",
     "Audio Processing",
@@ -22,8 +21,7 @@
     "Scene Understanding",
     "Semantic Segmentation",
     "Transfer Learning",
-    "Video Understanding",
-    "World Models"
+    "Video Understanding"
   ],
   "min_date": "2024-02-09",
   "max_date": "2026-12-10",

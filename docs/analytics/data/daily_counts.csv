@@ -1,5 +1,4 @@
 topic,date,count
-AI Safety,2026-12-10,87
 Action Recognition,2024-02-12,1
 Action Recognition,2024-02-13,2
 Action Recognition,2024-02-14,1
@@ -573,7 +572,6 @@ Action Recognition,2026-04-22,3
 Action Recognition,2026-04-28,1
 Action Recognition,2026-04-29,2
 Action Recognition,2026-04-30,6
-Action Recognition,2026-12-09,6
 Action Recognition,2026-12-10,4
 Anomaly Detection,2024-02-25,1
 Anomaly Detection,2024-02-26,2
@@ -2514,7 +2512,6 @@ Classification,2026-04-27,3
 Classification,2026-04-28,8
 Classification,2026-04-29,6
 Classification,2026-04-30,6
-Classification,2026-12-09,2
 Classification,2026-12-10,4
 Depth Estimation,2024-02-19,2
 Depth Estimation,2024-02-21,1
@@ -3091,7 +3088,6 @@ Depth Estimation,2026-04-27,1
 Depth Estimation,2026-04-28,2
 Depth Estimation,2026-04-29,1
 Depth Estimation,2026-04-30,1
-Depth Estimation,2026-12-09,3
 Depth Estimation,2026-12-10,2
 Diffusion Models,2026-04-13,25
 Diffusion Models,2026-04-14,20
@@ -3103,7 +3099,6 @@ Diffusion Models,2026-04-23,16
 Diffusion Models,2026-04-27,7
 Diffusion Models,2026-04-28,10
 Diffusion Models,2026-04-30,15
-Diffusion Models,2026-12-09,33
 Diffusion Models,2026-12-10,36
 Graph Neural Networks,2024-02-27,2
 Graph Neural Networks,2024-02-28,9
@@ -4232,7 +4227,6 @@ Image Generation,2026-04-27,10
 Image Generation,2026-04-28,10
 Image Generation,2026-04-29,8
 Image Generation,2026-04-30,3
-Image Generation,2026-12-09,14
 Image Generation,2026-12-10,8
 LLM,2024-02-28,10
 LLM,2024-02-29,10
@@ -5148,7 +5142,6 @@ Multimodal,2026-03-30,1
 Multimodal,2026-03-31,3
 Multimodal,2026-04-02,2
 Multimodal,2026-04-07,5
-Multimodal,2026-12-09,40
 Multimodal,2026-12-10,29
 Neural Rendering,2026-04-13,9
 Neural Rendering,2026-04-14,8
@@ -5162,7 +5155,6 @@ Neural Rendering,2026-04-27,3
 Neural Rendering,2026-04-28,3
 Neural Rendering,2026-04-29,6
 Neural Rendering,2026-04-30,9
-Neural Rendering,2026-12-09,7
 Neural Rendering,2026-12-10,8
 Object Detection,2024-02-27,3
 Object Detection,2024-02-28,8
@@ -5790,7 +5782,6 @@ Object Detection,2026-04-27,4
 Object Detection,2026-04-28,7
 Object Detection,2026-04-29,5
 Object Detection,2026-04-30,2
-Object Detection,2026-12-09,6
 Object Detection,2026-12-10,4
 Object Tracking,2024-02-24,2
 Object Tracking,2024-02-26,3
@@ -6263,7 +6254,6 @@ Object Tracking,2026-04-27,9
 Object Tracking,2026-04-28,5
 Object Tracking,2026-04-29,5
 Object Tracking,2026-04-30,5
-Object Tracking,2026-12-09,6
 Object Tracking,2026-12-10,6
 Optical Flow,2024-02-09,1
 Optical Flow,2024-02-12,1
@@ -6741,7 +6731,6 @@ Optical Flow,2026-04-20,2
 Optical Flow,2026-04-21,1
 Optical Flow,2026-04-27,2
 Optical Flow,2026-04-30,1
-Optical Flow,2026-12-09,3
 Optical Flow,2026-12-10,1
 Pose Estimation,2024-02-25,1
 Pose Estimation,2024-02-26,4
@@ -7415,7 +7404,6 @@ Pose Estimation,2026-04-22,2
 Pose Estimation,2026-04-27,3
 Pose Estimation,2026-04-29,3
 Pose Estimation,2026-04-30,1
-Pose Estimation,2026-12-09,2
 Pose Estimation,2026-12-10,4
 Reinforcement Learning,2024-02-28,10
 Reinforcement Learning,2024-02-29,10
@@ -8444,7 +8432,6 @@ Scene Understanding,2026-04-23,4
 Scene Understanding,2026-04-27,3
 Scene Understanding,2026-04-29,2
 Scene Understanding,2026-04-30,2
-Scene Understanding,2026-12-09,7
 Scene Understanding,2026-12-10,7
 Semantic Segmentation,2024-02-27,3
 Semantic Segmentation,2024-02-28,6
@@ -9086,7 +9073,6 @@ Semantic Segmentation,2026-04-27,8
 Semantic Segmentation,2026-04-28,5
 Semantic Segmentation,2026-04-29,6
 Semantic Segmentation,2026-04-30,5
-Semantic Segmentation,2026-12-09,7
 Semantic Segmentation,2026-12-10,4
 Transfer Learning,2024-02-28,9
 Transfer Learning,2024-02-29,5
@@ -9637,7 +9623,4 @@ Video Understanding,2026-04-27,2
 Video Understanding,2026-04-28,11
 Video Understanding,2026-04-29,7
 Video Understanding,2026-04-30,10
-Video Understanding,2026-12-09,14
 Video Understanding,2026-12-10,23
-World Models,2026-12-09,19
-World Models,2026-12-10,48

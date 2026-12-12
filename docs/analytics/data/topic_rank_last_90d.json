@@ -5,83 +5,73 @@
     "rank": 1
   },
   {
-    "topic": "AI Safety",
-    "count": 87,
+    "topic": "Diffusion Models",
+    "count": 36,
     "rank": 2
   },
   {
     "topic": "Multimodal",
-    "count": 69,
+    "count": 29,
     "rank": 3
   },
   {
-    "topic": "Diffusion Models",
-    "count": 69,
+    "topic": "Video Understanding",
+    "count": 23,
     "rank": 4
   },
   {
-    "topic": "World Models",
-    "count": 67,
+    "topic": "Image Generation",
+    "count": 8,
     "rank": 5
   },
   {
-    "topic": "Video Understanding",
-    "count": 37,
+    "topic": "Neural Rendering",
+    "count": 8,
     "rank": 6
   },
   {
-    "topic": "Image Generation",
-    "count": 22,
+    "topic": "Scene Understanding",
+    "count": 7,
     "rank": 7
   },
   {
-    "topic": "Neural Rendering",
-    "count": 15,
+    "topic": "Object Tracking",
+    "count": 6,
     "rank": 8
   },
   {
-    "topic": "Scene Understanding",
-    "count": 14,
+    "topic": "Classification",
+    "count": 4,
     "rank": 9
   },
   {
-    "topic": "Object Tracking",
-    "count": 12,
+    "topic": "Object Detection",
+    "count": 4,
     "rank": 10
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 11,
+    "count": 4,
     "rank": 11
   },
   {
-    "topic": "Object Detection",
-    "count": 10,
+    "topic": "Action Recognition",
+    "count": 4,
     "rank": 12
   },
   {
-    "topic": "Action Recognition",
-    "count": 10,
+    "topic": "Pose Estimation",
+    "count": 4,
     "rank": 13
   },
   {
-    "topic": "Classification",
-    "count": 6,
+    "topic": "Depth Estimation",
+    "count": 2,
     "rank": 14
   },
   {
-    "topic": "Pose Estimation",
-    "count": 6,
-    "rank": 15
-  },
-  {
-    "topic": "Depth Estimation",
-    "count": 5,
-    "rank": 16
-  },
-  {
     "topic": "Optical Flow",
-    "count": 4,
-    "rank": 17
+    "count": 1,
+    "rank": 15
   }
 ]

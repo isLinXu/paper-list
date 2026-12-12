@@ -1,101 +1,101 @@
 [
   {
-    "author": "Bin Liu",
-    "count": 3,
-    "rank": 1
-  },
-  {
-    "author": "Zhe Luo",
-    "count": 2,
-    "rank": 2
-  },
-  {
-    "author": "Runxuan Tang",
-    "count": 2,
-    "rank": 3
-  },
-  {
     "author": "Hoon Cho",
     "count": 2,
-    "rank": 4
+    "rank": 1
   },
   {
     "author": "Georg Hofmann",
     "count": 2,
-    "rank": 5
+    "rank": 2
   },
   {
     "author": "Qifei Wu",
     "count": 2,
-    "rank": 6
-  },
-  {
-    "author": "Zirui Li",
-    "count": 2,
-    "rank": 7
+    "rank": 3
   },
   {
     "author": "Yaying Chen",
     "count": 2,
-    "rank": 8
+    "rank": 4
   },
   {
     "author": "Ahmed Bourouis",
     "count": 2,
-    "rank": 9
-  },
-  {
-    "author": "Sebastian Garreis",
-    "count": 2,
-    "rank": 10
-  },
-  {
-    "author": "Kudakwashe Dube",
-    "count": 2,
-    "rank": 11
-  },
-  {
-    "author": "Jun Zhang",
-    "count": 2,
-    "rank": 12
+    "rank": 5
   },
   {
     "author": "Jinglun Yu",
     "count": 1,
-    "rank": 13
+    "rank": 6
   },
   {
     "author": "SangHun Im",
     "count": 1,
-    "rank": 14
+    "rank": 7
   },
   {
     "author": "Divyaansh Mertia",
     "count": 1,
-    "rank": 15
+    "rank": 8
   },
   {
     "author": "Khang Nguyen Quoc",
     "count": 1,
-    "rank": 16
-  },
-  {
-    "author": "Kyle West",
-    "count": 1,
-    "rank": 17
-  },
-  {
-    "author": "Anannya Paul",
-    "count": 1,
-    "rank": 18
+    "rank": 9
   },
   {
     "author": "Baichen Fan",
     "count": 1,
-    "rank": 19
+    "rank": 10
   },
   {
     "author": "Abhineet Kumar Pandey",
+    "count": 1,
+    "rank": 11
+  },
+  {
+    "author": "Peiran Peng",
+    "count": 1,
+    "rank": 12
+  },
+  {
+    "author": "Zhe Luo",
+    "count": 1,
+    "rank": 13
+  },
+  {
+    "author": "Jeffrey Liu",
+    "count": 1,
+    "rank": 14
+  },
+  {
+    "author": "Prithivraj Selvakumar",
+    "count": 1,
+    "rank": 15
+  },
+  {
+    "author": "Gerard Villarroya-Piqué",
+    "count": 1,
+    "rank": 16
+  },
+  {
+    "author": "Yiming Hao",
+    "count": 1,
+    "rank": 17
+  },
+  {
+    "author": "Jianxing Chen",
+    "count": 1,
+    "rank": 18
+  },
+  {
+    "author": "Jiaju Yin",
+    "count": 1,
+    "rank": 19
+  },
+  {
+    "author": "Risa Shinoda",
     "count": 1,
     "rank": 20
   }
