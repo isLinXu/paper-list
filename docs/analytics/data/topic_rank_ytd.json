@@ -1,7 +1,7 @@
 [
   {
     "topic": "LLM",
-    "count": 4020,
+    "count": 3926,
     "rank": 1
   },
   {
@@ -16,7 +16,7 @@
   },
   {
     "topic": "Image Generation",
-    "count": 985,
+    "count": 977,
     "rank": 4
   },
   {
@@ -31,17 +31,17 @@
   },
   {
     "topic": "Object Detection",
-    "count": 434,
+    "count": 430,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 397,
+    "count": 393,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 381,
+    "count": 377,
     "rank": 9
   },
   {
@@ -51,52 +51,52 @@
   },
   {
     "topic": "Pose Estimation",
-    "count": 229,
+    "count": 225,
     "rank": 11
   },
   {
-    "topic": "Diffusion Models",
-    "count": 202,
+    "topic": "Scene Understanding",
+    "count": 186,
     "rank": 12
   },
   {
-    "topic": "Scene Understanding",
-    "count": 193,
+    "topic": "Diffusion Models",
+    "count": 166,
     "rank": 13
   },
   {
     "topic": "Depth Estimation",
-    "count": 148,
+    "count": 146,
     "rank": 14
   },
   {
-    "topic": "Video Understanding",
-    "count": 141,
+    "topic": "Action Recognition",
+    "count": 134,
     "rank": 15
   },
   {
-    "topic": "Action Recognition",
-    "count": 138,
+    "topic": "Object Tracking",
+    "count": 128,
     "rank": 16
   },
   {
-    "topic": "Multimodal",
-    "count": 138,
+    "topic": "Video Understanding",
+    "count": 118,
     "rank": 17
   },
   {
-    "topic": "Object Tracking",
-    "count": 134,
+    "topic": "Multimodal",
+    "count": 109,
     "rank": 18
   },
   {
     "topic": "Optical Flow",
-    "count": 79,
+    "count": 78,
     "rank": 19
   },
   {
     "topic": "Neural Rendering",
-    "count": 77,
+    "count": 69,
     "rank": 20
   }
 ]
