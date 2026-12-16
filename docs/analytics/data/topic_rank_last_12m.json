@@ -1,37 +1,37 @@
 [
   {
     "topic": "LLM",
-    "count": 4401,
+    "count": 4304,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 3021,
+    "count": 2998,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2158,
+    "count": 2145,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1086,
+    "count": 1087,
     "rank": 4
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 535,
+    "count": 523,
     "rank": 5
   },
   {
     "topic": "Anomaly Detection",
-    "count": 521,
+    "count": 517,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 480,
+    "count": 479,
     "rank": 7
   },
   {
@@ -41,62 +41,62 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 407,
+    "count": 416,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 335,
+    "count": 333,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 259,
+    "count": 262,
     "rank": 11
   },
   {
     "topic": "Diffusion Models",
-    "count": 217,
+    "count": 232,
     "rank": 12
   },
   {
     "topic": "Scene Understanding",
-    "count": 210,
+    "count": 211,
     "rank": 13
   },
   {
     "topic": "Multimodal",
-    "count": 180,
+    "count": 208,
     "rank": 14
   },
   {
-    "topic": "Depth Estimation",
-    "count": 163,
+    "topic": "Action Recognition",
+    "count": 168,
     "rank": 15
   },
   {
-    "topic": "Action Recognition",
-    "count": 161,
+    "topic": "Depth Estimation",
+    "count": 165,
     "rank": 16
   },
   {
     "topic": "Object Tracking",
-    "count": 153,
+    "count": 157,
     "rank": 17
   },
   {
     "topic": "Video Understanding",
-    "count": 140,
+    "count": 151,
     "rank": 18
   },
   {
-    "topic": "Optical Flow",
-    "count": 90,
+    "topic": "Neural Rendering",
+    "count": 93,
     "rank": 19
   },
   {
-    "topic": "Neural Rendering",
-    "count": 84,
+    "topic": "AI Safety",
+    "count": 91,
     "rank": 20
   }
 ]

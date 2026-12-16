@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:40:30+00:00",
+  "generated_at": "2026-12-16T11:40:22+00:00",
   "topics": [
     "AI Safety",
     "Action Recognition",
@@ -25,7 +25,7 @@
     "Video Understanding"
   ],
   "min_date": "2024-02-09",
-  "max_date": "2026-12-14",
+  "max_date": "2026-12-15",
   "granularities": [
     "day",
     "month"
