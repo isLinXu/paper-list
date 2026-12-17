@@ -1,7 +1,6 @@
 {
-  "generated_at": "2026-12-16T11:40:22+00:00",
+  "generated_at": "2026-12-17T05:01:52+00:00",
   "topics": [
-    "AI Safety",
     "Action Recognition",
     "Anomaly Detection",
     "Audio Processing",
@@ -21,11 +20,12 @@
     "Reinforcement Learning",
     "Scene Understanding",
     "Semantic Segmentation",
+    "Time Series & Anomaly",
     "Transfer Learning",
     "Video Understanding"
   ],
   "min_date": "2024-02-09",
-  "max_date": "2026-12-15",
+  "max_date": "2026-12-16",
   "granularities": [
     "day",
     "month"

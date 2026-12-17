@@ -1,10 +1,5 @@
 [
   {
-    "topic": "AI Safety",
-    "date": "2026-12",
-    "count": 91
-  },
-  {
     "topic": "Action Recognition",
     "date": "2024-02",
     "count": 11
@@ -142,7 +137,7 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12",
-    "count": 13
+    "count": 5
   },
   {
     "topic": "Anomaly Detection",
@@ -282,7 +277,7 @@
   {
     "topic": "Anomaly Detection",
     "date": "2026-12",
-    "count": 1
+    "count": 2
   },
   {
     "topic": "Audio Processing",
@@ -552,7 +547,7 @@
   {
     "topic": "Classification",
     "date": "2026-12",
-    "count": 5
+    "count": 4
   },
   {
     "topic": "Depth Estimation",
@@ -692,7 +687,7 @@
   {
     "topic": "Depth Estimation",
     "date": "2026-12",
-    "count": 7
+    "count": 6
   },
   {
     "topic": "Diffusion Models",
@@ -702,7 +697,7 @@
   {
     "topic": "Diffusion Models",
     "date": "2026-12",
-    "count": 66
+    "count": 52
   },
   {
     "topic": "Graph Neural Networks",
@@ -833,6 +828,11 @@
     "topic": "Graph Neural Networks",
     "date": "2026-04",
     "count": 33
+  },
+  {
+    "topic": "Graph Neural Networks",
+    "date": "2026-12",
+    "count": 7
   },
   {
     "topic": "Image Generation",
@@ -972,7 +972,7 @@
   {
     "topic": "Image Generation",
     "date": "2026-12",
-    "count": 22
+    "count": 17
   },
   {
     "topic": "LLM",
@@ -1108,6 +1108,11 @@
     "topic": "LLM",
     "date": "2026-04",
     "count": 551
+  },
+  {
+    "topic": "LLM",
+    "date": "2026-12",
+    "count": 95
   },
   {
     "topic": "Latent Space LLM",
@@ -1252,7 +1257,7 @@
   {
     "topic": "Multimodal",
     "date": "2026-12",
-    "count": 84
+    "count": 55
   },
   {
     "topic": "Neural Rendering",
@@ -1262,7 +1267,7 @@
   {
     "topic": "Neural Rendering",
     "date": "2026-12",
-    "count": 24
+    "count": 13
   },
   {
     "topic": "Object Detection",
@@ -1397,7 +1402,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "count": 12
+    "count": 10
   },
   {
     "topic": "Object Tracking",
@@ -1537,7 +1542,7 @@
   {
     "topic": "Object Tracking",
     "date": "2026-12",
-    "count": 20
+    "count": 14
   },
   {
     "topic": "Optical Flow",
@@ -1817,7 +1822,7 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "count": 11
+    "count": 4
   },
   {
     "topic": "Reinforcement Learning",
@@ -2087,7 +2092,7 @@
   {
     "topic": "Scene Understanding",
     "date": "2026-12",
-    "count": 6
+    "count": 8
   },
   {
     "topic": "Semantic Segmentation",
@@ -2217,7 +2222,12 @@
   {
     "topic": "Semantic Segmentation",
     "date": "2026-12",
-    "count": 16
+    "count": 13
+  },
+  {
+    "topic": "Time Series & Anomaly",
+    "date": "2026-12",
+    "count": 18
   },
   {
     "topic": "Transfer Learning",
@@ -2357,6 +2367,6 @@
   {
     "topic": "Video Understanding",
     "date": "2026-12",
-    "count": 33
+    "count": 32
   }
 ]
