@@ -1,92 +1,92 @@
 [
   {
     "topic": "LLM",
-    "count": 4368,
+    "count": 4288,
     "rank": 1
   },
   {
     "topic": "Transfer Learning",
-    "count": 2978,
+    "count": 2927,
     "rank": 2
   },
   {
     "topic": "Reinforcement Learning",
-    "count": 2124,
+    "count": 2094,
     "rank": 3
   },
   {
     "topic": "Image Generation",
-    "count": 1077,
+    "count": 1059,
     "rank": 4
   },
   {
     "topic": "Graph Neural Networks",
-    "count": 528,
+    "count": 513,
     "rank": 5
   },
   {
     "topic": "Anomaly Detection",
-    "count": 514,
+    "count": 509,
     "rank": 6
   },
   {
     "topic": "Object Detection",
-    "count": 477,
+    "count": 470,
     "rank": 7
   },
   {
     "topic": "Classification",
-    "count": 415,
+    "count": 409,
     "rank": 8
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 413,
+    "count": 403,
     "rank": 9
   },
   {
     "topic": "Audio Processing",
-    "count": 331,
+    "count": 329,
     "rank": 10
   },
   {
     "topic": "Pose Estimation",
-    "count": 255,
+    "count": 253,
     "rank": 11
   },
   {
-    "topic": "Diffusion Models",
-    "count": 218,
+    "topic": "Scene Understanding",
+    "count": 207,
     "rank": 12
   },
   {
-    "topic": "Scene Understanding",
-    "count": 212,
+    "topic": "Diffusion Models",
+    "count": 207,
     "rank": 13
   },
   {
-    "topic": "Multimodal",
-    "count": 179,
+    "topic": "Depth Estimation",
+    "count": 158,
     "rank": 14
   },
   {
-    "topic": "Depth Estimation",
-    "count": 163,
+    "topic": "Action Recognition",
+    "count": 154,
     "rank": 15
   },
   {
-    "topic": "Action Recognition",
-    "count": 158,
+    "topic": "Multimodal",
+    "count": 154,
     "rank": 16
   },
   {
     "topic": "Object Tracking",
-    "count": 151,
+    "count": 147,
     "rank": 17
   },
   {
     "topic": "Video Understanding",
-    "count": 150,
+    "count": 138,
     "rank": 18
   },
   {
@@ -96,7 +96,7 @@
   },
   {
     "topic": "Neural Rendering",
-    "count": 82,
+    "count": 76,
     "rank": 20
   }
 ]

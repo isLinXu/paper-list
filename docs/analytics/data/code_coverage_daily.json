@@ -4012,8 +4012,8 @@
   },
   {
     "topic": "Action Recognition",
-    "date": "2026-12-15",
-    "total": 5,
+    "date": "2026-12-16",
+    "total": 3,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -8380,15 +8380,15 @@
   },
   {
     "topic": "Anomaly Detection",
-    "date": "2026-12-15",
-    "total": 1,
+    "date": "2026-12-16",
+    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Anomaly Detection",
-    "date": "2026-12-16",
-    "total": 1,
+    "date": "2026-12-17",
+    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -17605,13 +17605,6 @@
     "code_coverage": 0.0
   },
   {
-    "topic": "Classification",
-    "date": "2026-12-15",
-    "total": 4,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
     "topic": "Depth Estimation",
     "date": "2024-02-19",
     "total": 2,
@@ -21638,15 +21631,8 @@
   },
   {
     "topic": "Depth Estimation",
-    "date": "2026-12-15",
-    "total": 4,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Depth Estimation",
     "date": "2026-12-16",
-    "total": 2,
+    "total": 3,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -21722,15 +21708,15 @@
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-12-15",
-    "total": 34,
+    "date": "2026-12-16",
+    "total": 39,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Diffusion Models",
-    "date": "2026-12-16",
-    "total": 18,
+    "date": "2026-12-17",
+    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -25732,20 +25718,6 @@
     "code_coverage": 0.0
   },
   {
-    "topic": "Graph Neural Networks",
-    "date": "2026-12-15",
-    "total": 2,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Graph Neural Networks",
-    "date": "2026-12-16",
-    "total": 5,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
     "topic": "Image Generation",
     "date": "2024-02-27",
     "total": 1,
@@ -29639,15 +29611,15 @@
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "total": 13,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Image Generation",
-    "date": "2026-12-16",
-    "total": 4,
+    "date": "2026-12-17",
+    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -32607,15 +32579,15 @@
   },
   {
     "topic": "LLM",
-    "date": "2026-12-15",
-    "total": 53,
+    "date": "2026-12-16",
+    "total": 83,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "LLM",
-    "date": "2026-12-16",
-    "total": 42,
+    "date": "2026-12-17",
+    "total": 10,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -36058,15 +36030,15 @@
   },
   {
     "topic": "Multimodal",
-    "date": "2026-12-15",
-    "total": 39,
+    "date": "2026-12-16",
+    "total": 29,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Multimodal",
-    "date": "2026-12-16",
-    "total": 16,
+    "date": "2026-12-17",
+    "total": 4,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -36156,15 +36128,15 @@
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-15",
-    "total": 11,
+    "date": "2026-12-16",
+    "total": 6,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Neural Rendering",
-    "date": "2026-12-16",
-    "total": 2,
+    "date": "2026-12-17",
+    "total": 1,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -40552,13 +40524,6 @@
   },
   {
     "topic": "Object Detection",
-    "date": "2026-12-15",
-    "total": 6,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Object Detection",
     "date": "2026-12-16",
     "total": 4,
     "code_covered": 0,
@@ -43863,15 +43828,15 @@
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-15",
-    "total": 12,
+    "date": "2026-12-16",
+    "total": 10,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Object Tracking",
-    "date": "2026-12-16",
-    "total": 2,
+    "date": "2026-12-17",
+    "total": 1,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -47209,7 +47174,14 @@
   },
   {
     "topic": "Optical Flow",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
+    "total": 1,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "Optical Flow",
+    "date": "2026-12-17",
     "total": 1,
     "code_covered": 0,
     "code_coverage": 0.0
@@ -51920,7 +51892,7 @@
   },
   {
     "topic": "Pose Estimation",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "total": 4,
     "code_covered": 0,
     "code_coverage": 0.0
@@ -59116,15 +59088,8 @@
   },
   {
     "topic": "Scene Understanding",
-    "date": "2026-12-15",
-    "total": 5,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Scene Understanding",
     "date": "2026-12-16",
-    "total": 3,
+    "total": 5,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -63610,29 +63575,15 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-15",
-    "total": 12,
-    "code_covered": 1,
-    "code_coverage": 0.0833
+    "date": "2026-12-16",
+    "total": 5,
+    "code_covered": 0,
+    "code_coverage": 0.0
   },
   {
     "topic": "Semantic Segmentation",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "total": 1,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Time Series & Anomaly",
-    "date": "2026-12-15",
-    "total": 10,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Time Series & Anomaly",
-    "date": "2026-12-16",
-    "total": 8,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -67481,15 +67432,29 @@
   },
   {
     "topic": "Video Understanding",
-    "date": "2026-12-15",
-    "total": 20,
+    "date": "2026-12-16",
+    "total": 19,
     "code_covered": 0,
     "code_coverage": 0.0
   },
   {
     "topic": "Video Understanding",
+    "date": "2026-12-17",
+    "total": 1,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "World Models",
     "date": "2026-12-16",
-    "total": 12,
+    "total": 63,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "World Models",
+    "date": "2026-12-17",
+    "total": 4,
     "code_covered": 0,
     "code_coverage": 0.0
   }
