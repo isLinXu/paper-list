@@ -2,11 +2,11 @@
 
 Lane: **Intelligence Stack**
 
-Total papers: **76**
+Total papers: **75**
 
-Latest archive month: **2026-10** (76 papers)
+Latest archive month: **2026-12** (75 papers)
 
-Topic neighbors: [← World Models](World_Models.md) · [Reinforcement Learning →](Reinforcement_Learning.md)
+Topic neighbors: [← Neural Rendering](Neural_Rendering.md) · [Reinforcement Learning →](Reinforcement_Learning.md)
 
 ### Reasoning
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **Reasoning**. Start with the latest mo
 
 ## Monthly Archives
 
-- [2026-10](Reasoning/2026-10.md) (76 papers)
+- [2026-12](Reasoning/2026-12.md) (75 papers)
 
 <p align=right>(<a href=index.md>back to main</a>)</p>
 

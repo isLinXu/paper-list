@@ -277,7 +277,7 @@
   {
     "topic": "Anomaly Detection",
     "date": "2026-12",
-    "count": 4
+    "count": 1
   },
   {
     "topic": "Audio Processing",
@@ -545,6 +545,11 @@
     "count": 68
   },
   {
+    "topic": "Classification",
+    "date": "2026-12",
+    "count": 7
+  },
+  {
     "topic": "Depth Estimation",
     "date": "2024-02",
     "count": 11
@@ -692,7 +697,7 @@
   {
     "topic": "Diffusion Models",
     "date": "2026-12",
-    "count": 41
+    "count": 36
   },
   {
     "topic": "Graph Neural Networks",
@@ -962,7 +967,7 @@
   {
     "topic": "Image Generation",
     "date": "2026-12",
-    "count": 15
+    "count": 6
   },
   {
     "topic": "LLM",
@@ -1102,7 +1107,7 @@
   {
     "topic": "LLM",
     "date": "2026-12",
-    "count": 93
+    "count": 92
   },
   {
     "topic": "Latent Space LLM",
@@ -1247,7 +1252,7 @@
   {
     "topic": "Multimodal",
     "date": "2026-12",
-    "count": 33
+    "count": 28
   },
   {
     "topic": "Neural Rendering",
@@ -1257,7 +1262,7 @@
   {
     "topic": "Neural Rendering",
     "date": "2026-12",
-    "count": 7
+    "count": 4
   },
   {
     "topic": "Object Detection",
@@ -1392,7 +1397,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "count": 4
+    "count": 9
   },
   {
     "topic": "Object Tracking",
@@ -1532,7 +1537,7 @@
   {
     "topic": "Object Tracking",
     "date": "2026-12",
-    "count": 11
+    "count": 13
   },
   {
     "topic": "Optical Flow",
@@ -1672,7 +1677,7 @@
   {
     "topic": "Optical Flow",
     "date": "2026-12",
-    "count": 2
+    "count": 3
   },
   {
     "topic": "Pose Estimation",
@@ -1812,7 +1817,12 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "count": 4
+    "count": 5
+  },
+  {
+    "topic": "Reasoning",
+    "date": "2026-12",
+    "count": 75
   },
   {
     "topic": "Reinforcement Learning",
@@ -2212,7 +2222,7 @@
   {
     "topic": "Semantic Segmentation",
     "date": "2026-12",
-    "count": 6
+    "count": 8
   },
   {
     "topic": "Transfer Learning",
@@ -2352,11 +2362,6 @@
   {
     "topic": "Video Understanding",
     "date": "2026-12",
-    "count": 20
-  },
-  {
-    "topic": "World Models",
-    "date": "2026-12",
-    "count": 67
+    "count": 15
   }
 ]

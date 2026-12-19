@@ -1,66 +1,66 @@
 [
   {
     "topic": "LLM",
-    "count": 93,
+    "count": 92,
     "rank": 1
   },
   {
-    "topic": "World Models",
-    "count": 67,
+    "topic": "Reasoning",
+    "count": 75,
     "rank": 2
   },
   {
     "topic": "Diffusion Models",
-    "count": 41,
+    "count": 36,
     "rank": 3
   },
   {
     "topic": "Multimodal",
-    "count": 33,
+    "count": 28,
     "rank": 4
   },
   {
     "topic": "Video Understanding",
-    "count": 20,
+    "count": 15,
     "rank": 5
   },
   {
-    "topic": "Image Generation",
-    "count": 15,
+    "topic": "Object Tracking",
+    "count": 13,
     "rank": 6
   },
   {
-    "topic": "Object Tracking",
-    "count": 11,
+    "topic": "Object Detection",
+    "count": 9,
     "rank": 7
   },
   {
-    "topic": "Neural Rendering",
-    "count": 7,
+    "topic": "Semantic Segmentation",
+    "count": 8,
     "rank": 8
   },
   {
-    "topic": "Semantic Segmentation",
-    "count": 6,
+    "topic": "Classification",
+    "count": 7,
     "rank": 9
+  },
+  {
+    "topic": "Image Generation",
+    "count": 6,
+    "rank": 10
+  },
+  {
+    "topic": "Pose Estimation",
+    "count": 5,
+    "rank": 11
   },
   {
     "topic": "Scene Understanding",
     "count": 5,
-    "rank": 10
-  },
-  {
-    "topic": "Object Detection",
-    "count": 4,
-    "rank": 11
-  },
-  {
-    "topic": "Pose Estimation",
-    "count": 4,
     "rank": 12
   },
   {
-    "topic": "Anomaly Detection",
+    "topic": "Neural Rendering",
     "count": 4,
     "rank": 13
   },
@@ -76,7 +76,12 @@
   },
   {
     "topic": "Optical Flow",
-    "count": 2,
+    "count": 3,
     "rank": 16
+  },
+  {
+    "topic": "Anomaly Detection",
+    "count": 1,
+    "rank": 17
   }
 ]
