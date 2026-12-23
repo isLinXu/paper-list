@@ -1,13 +1,15 @@
 topic,count,rank
-LLM,30,1
-Diffusion Models,12,2
-Multimodal,7,3
-Video Understanding,6,4
-Image Generation,4,5
-Object Detection,3,6
-Semantic Segmentation,3,7
-Object Tracking,2,8
-Scene Understanding,2,9
-Neural Rendering,2,10
-Classification,1,11
-Action Recognition,1,12
+Diffusion Models,46,1
+Image Generation,31,2
+Video Understanding,23,3
+Object Tracking,12,4
+Classification,8,5
+Object Detection,8,6
+Semantic Segmentation,8,7
+Neural Rendering,8,8
+Action Recognition,7,9
+Pose Estimation,5,10
+Optical Flow,5,11
+Scene Understanding,4,12
+Depth Estimation,2,13
+Anomaly Detection,2,14
