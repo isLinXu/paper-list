@@ -191,7 +191,7 @@
   {
     "topic": "Action Recognition",
     "date": "2026-12",
-    "total": 7,
+    "total": 6,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -381,13 +381,6 @@
     "topic": "Anomaly Detection",
     "date": "2026-04",
     "total": 33,
-    "code_covered": 0,
-    "code_coverage": 0.0
-  },
-  {
-    "topic": "Anomaly Detection",
-    "date": "2026-12",
-    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -765,7 +758,7 @@
   {
     "topic": "Classification",
     "date": "2026-12",
-    "total": 8,
+    "total": 9,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -961,7 +954,7 @@
   {
     "topic": "Depth Estimation",
     "date": "2026-12",
-    "total": 2,
+    "total": 4,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -975,7 +968,7 @@
   {
     "topic": "Diffusion Models",
     "date": "2026-12",
-    "total": 46,
+    "total": 53,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1353,7 +1346,7 @@
   {
     "topic": "Image Generation",
     "date": "2026-12",
-    "total": 31,
+    "total": 17,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1543,6 +1536,13 @@
     "topic": "LLM",
     "date": "2026-04",
     "total": 551,
+    "code_covered": 0,
+    "code_coverage": 0.0
+  },
+  {
+    "topic": "LLM",
+    "date": "2026-12",
+    "total": 97,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1752,7 +1752,7 @@
   {
     "topic": "Neural Rendering",
     "date": "2026-12",
-    "total": 8,
+    "total": 16,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -1941,7 +1941,7 @@
   {
     "topic": "Object Detection",
     "date": "2026-12",
-    "total": 8,
+    "total": 7,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2137,7 +2137,7 @@
   {
     "topic": "Object Tracking",
     "date": "2026-12",
-    "total": 12,
+    "total": 8,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2333,7 +2333,7 @@
   {
     "topic": "Optical Flow",
     "date": "2026-12",
-    "total": 5,
+    "total": 2,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2529,7 +2529,7 @@
   {
     "topic": "Pose Estimation",
     "date": "2026-12",
-    "total": 5,
+    "total": 6,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -2907,7 +2907,7 @@
   {
     "topic": "Scene Understanding",
     "date": "2026-12",
-    "total": 4,
+    "total": 5,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -3089,7 +3089,7 @@
   {
     "topic": "Semantic Segmentation",
     "date": "2026-12",
-    "total": 8,
+    "total": 3,
     "code_covered": 0,
     "code_coverage": 0.0
   },
@@ -3285,7 +3285,7 @@
   {
     "topic": "Video Understanding",
     "date": "2026-12",
-    "total": 23,
+    "total": 28,
     "code_covered": 0,
     "code_coverage": 0.0
   }
