@@ -1,15 +1,16 @@
 topic,count,rank
-LLM,97,1
-Diffusion Models,53,2
-Video Understanding,28,3
-Image Generation,17,4
-Neural Rendering,16,5
-Classification,9,6
-Object Tracking,8,7
-Object Detection,7,8
-Action Recognition,6,9
-Pose Estimation,6,10
-Scene Understanding,5,11
-Depth Estimation,4,12
+Multimodal,48,1
+Diffusion Models,38,2
+Video Understanding,14,3
+Neural Rendering,14,4
+Image Generation,13,5
+Object Tracking,12,6
+Scene Understanding,10,7
+Graph Neural Networks,9,8
+Pose Estimation,8,9
+Classification,7,10
+Action Recognition,5,11
+Object Detection,4,12
 Semantic Segmentation,3,13
-Optical Flow,2,14
+Depth Estimation,3,14
+Optical Flow,3,15

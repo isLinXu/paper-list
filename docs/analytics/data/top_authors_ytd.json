@@ -1,11 +1,11 @@
 [
   {
-    "author": "Yu Li",
-    "count": 9,
+    "author": "Yizhan Feng",
+    "count": 8,
     "rank": 1
   },
   {
-    "author": "Yizhan Feng",
+    "author": "Yu Li",
     "count": 8,
     "rank": 2
   },
@@ -55,12 +55,12 @@
     "rank": 11
   },
   {
-    "author": "Yuxuan Li",
+    "author": "John J. Han",
     "count": 6,
     "rank": 12
   },
   {
-    "author": "Yuan Gao",
+    "author": "Yuxuan Li",
     "count": 6,
     "rank": 13
   },
@@ -75,27 +75,27 @@
     "rank": 15
   },
   {
-    "author": "Xiang Li",
+    "author": "Wei Zhu",
     "count": 6,
     "rank": 16
   },
   {
-    "author": "Wei Zhu",
+    "author": "Jie Cao",
     "count": 6,
     "rank": 17
   },
   {
-    "author": "Haoyu Wang",
-    "count": 6,
+    "author": "Teerapong Panboonyuen",
+    "count": 5,
     "rank": 18
   },
   {
-    "author": "Jie Cao",
-    "count": 6,
+    "author": "Markus Gross",
+    "count": 5,
     "rank": 19
   },
   {
-    "author": "Teerapong Panboonyuen",
+    "author": "Jiaxin Zhang",
     "count": 5,
     "rank": 20
   }

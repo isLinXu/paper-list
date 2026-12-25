@@ -1,21 +1,21 @@
 topic,count,rank
-LLM,4190,1
-Transfer Learning,2786,2
-Reinforcement Learning,1994,3
-Image Generation,1016,4
-Anomaly Detection,491,5
-Graph Neural Networks,480,6
-Object Detection,451,7
-Classification,410,8
-Semantic Segmentation,392,9
-Audio Processing,323,10
-Pose Estimation,243,11
-Diffusion Models,219,12
-Scene Understanding,200,13
-Depth Estimation,153,14
-Action Recognition,147,15
-Video Understanding,146,16
-Object Tracking,138,17
-Multimodal,114,18
-Neural Rendering,85,19
-Optical Flow,83,20
+LLM,4024,1
+Transfer Learning,2744,2
+Reinforcement Learning,1963,3
+Image Generation,997,4
+Anomaly Detection,484,5
+Graph Neural Networks,481,6
+Object Detection,442,7
+Classification,404,8
+Semantic Segmentation,388,9
+Audio Processing,320,10
+Pose Estimation,240,11
+Diffusion Models,204,12
+Scene Understanding,201,13
+Multimodal,159,14
+Depth Estimation,151,15
+Action Recognition,143,16
+Object Tracking,142,17
+Video Understanding,132,18
+Optical Flow,84,19
+Neural Rendering,83,20
