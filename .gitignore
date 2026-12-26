@@ -4,7 +4,7 @@ __pycache__/
 *.pyc
 *.pyo
 .DS_Store
-data/
+/data/
 *.db
 output.json
 output_web.json
@@ -14,16 +14,16 @@ docs/.jekyll-cache/
 docs/_site/
 
 # Downloaded PDF directories (local only)
-Audio Processing/
-Classification/
-Depth Estimation/
-Graph Neural Networks/
-Image Generation/
-LLM/
-Multimodal/
-Object Detection/
-Pose Estimation/
-Reinforcement Learning/
-Scene Understanding/
-Semantic Segmentation/
+/Audio Processing/
+/Classification/
+/Depth Estimation/
+/Graph Neural Networks/
+/Image Generation/
+/LLM/
+/Multimodal/
+/Object Detection/
+/Pose Estimation/
+/Reinforcement Learning/
+/Scene Understanding/
+/Semantic Segmentation/
 paper_downloader.log

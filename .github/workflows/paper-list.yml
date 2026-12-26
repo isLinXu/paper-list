@@ -82,6 +82,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Stage README + entire docs tree (includes docs/data shards and analytics outputs)
           git add README.md docs
+          python scripts/validate_archives.py
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
