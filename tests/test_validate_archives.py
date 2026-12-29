@@ -1,5 +1,7 @@
+import json
 import os
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -111,6 +113,124 @@ class ArchiveValidationTests(unittest.TestCase):
         self.hub("Time_Series_&_Anomaly")
         self.write("docs/Time_Series_&_Anomaly/2026-12.md", "month")
         self.write("docs/data/2026-12.json", "{}")
+        self.git("add", "docs")
+        self.assertEqual(validate(self.root), [])
+
+    @staticmethod
+    def record(paper_id, day="2026-12-15", title="Fixture"):
+        return {"arxiv_id": paper_id, "date": day, "title": title, "authors": "Example"}
+
+    def render(self, records, save=True):
+        previous = Path.cwd()
+        try:
+            os.chdir(self.root)
+            if save:
+                save_paper_store("docs/data", {"LLM": records})
+            write_monthly_archive("LLM", records, {}, to_web=True, use_title=True)
+        finally:
+            os.chdir(previous)
+
+    def commit_docs(self):
+        self.git("add", "docs")
+        self.git("commit", "-qm", "prior published snapshot")
+        return self.git("rev-parse", "HEAD").strip()
+
+    def test_nonempty_partial_month_cannot_overwrite_legacy_markdown(self):
+        # Same shape as the observed incident: old archive exists, JSON
+        # was never tracked; a nonempty newly created shard rewrites it.
+        older = {f"2612.{i:05d}": self.record(f"2612.{i:05d}")
+                 for i in range(1, 92)}
+        self.render(older, save=False)
+        self.commit_docs()
+        newer = {f"2612.{i:05d}": self.record(f"2612.{i:05d}", "2026-12-27")
+                 for i in range(100, 122)}
+        self.render(newer)
+        self.git("add", "docs")
+        errors = validate(self.root)
+        self.assertTrue(any("docs/LLM/2026-12.md: archive continuity violation: 91 existing" in e
+                            for e in errors), errors)
+        # Green path and matching new counts are not evidence of continuity.
+        self.assertFalse(any("missing staged" in e for e in errors))
+
+    def test_true_append_and_metadata_enrichment_preserve_records(self):
+        older = {"2612.00001": self.record("2612.00001")}
+        self.render(older)
+        self.commit_docs()
+        newer = {
+            "2612.00001": {**older["2612.00001"], "title": "Edited title",
+                           "code_url": "https://github.com/example/project"},
+            "2612.00002": self.record("2612.00002", "2026-12-27"),
+            "2701.00001": self.record("2701.00001", "2027-01-01"),
+        }
+        self.render(newer)
+        self.git("add", "docs")
+        self.assertEqual(validate(self.root), [])
+
+    def test_shard_topic_membership_removal_blocked_even_if_id_retained_elsewhere(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        self.commit_docs()
+        self.write("docs/data/2026-12.json",
+                   json.dumps({"Other": {"2612.00001": self.record("2612.00001")}}))
+        self.git("add", "docs/data/2026-12.json")
+        errors = validate(self.root)
+        self.assertTrue(any("docs/data/2026-12.json: archive continuity violation: 1 existing" in e
+                            for e in errors), errors)
+
+    def test_complete_new_month_does_not_hide_prior_navigable_month(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        self.commit_docs()
+        # The older target and source remain on disk but its hub link vanishes.
+        self.write("docs/LLM.md", "## LLM\n\n## Monthly Archives\n")
+        self.git("add", "docs/LLM.md")
+        errors = validate(self.root)
+        self.assertIn("docs/LLM.md: archive continuity violation: existing navigation month 2026-12 removed", errors)
+
+    def test_deleted_orphan_archive_and_shard_blocked(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        self.write("docs/LLM.md", "## LLM\n")  # already orphaned in prior snapshot
+        self.commit_docs()
+        self.git("rm", "docs/LLM/2026-12.md", "docs/data/2026-12.json")
+        errors = validate(self.root)
+        self.assertIn("docs/LLM/2026-12.md: archive continuity violation: existing file removed", errors)
+        self.assertIn("docs/data/2026-12.json: archive continuity violation: existing file removed", errors)
+
+    def test_invalid_staged_shard_rejected(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        self.commit_docs()
+        self.write("docs/data/2026-12.json", "[]")
+        self.git("add", "docs/data/2026-12.json")
+        self.assertTrue(any("cannot validate archive continuity" in e for e in validate(self.root)))
+
+    def test_staged_and_committed_snapshot_guard_not_worktree(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        base = self.commit_docs()
+        self.render({"2612.00002": self.record("2612.00002")})
+        self.git("add", "docs")
+        # A clean-looking working tree must not mask the unsafe staged bytes.
+        self.render({"2612.00001": self.record("2612.00001"),
+                     "2612.00002": self.record("2612.00002")})
+        self.assertTrue(any("archive continuity violation" in e for e in validate(self.root)))
+        self.git("commit", "-qm", "unsafe candidate")
+        self.assertTrue(any("archive continuity violation" in e
+                            for e in validate(self.root, base=base, candidate="HEAD")))
+        script = Path(__file__).resolve().parents[1] / "scripts" / "validate_archives.py"
+        result = subprocess.run([sys.executable, str(script), "--base", base, "--candidate", "HEAD"],
+                                cwd=self.root, text=True, capture_output=True)
+        self.assertEqual(result.returncode, 1)
+        self.assertIn("Publication blocked", result.stdout)
+
+    def test_reordering_versions_and_new_links_allowed(self):
+        self.render({"2612.00001": self.record("2612.00001")})
+        self.commit_docs()
+        # A newer version is the same base ID, not a removal.
+        self.render({"2612.00001v2": self.record("2612.00001v2")})
+        self.git("add", "docs")
+        self.assertEqual(validate(self.root), [])
+
+    def test_legacy_missing_target_link_removal_is_not_record_removal(self):
+        self.hub("Legacy")
+        self.commit_docs()
+        self.write("docs/Legacy.md", "## Legacy\n")
         self.git("add", "docs")
         self.assertEqual(validate(self.root), [])
 
