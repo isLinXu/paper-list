@@ -1,0 +1,719 @@
+{
+    "Object Detection": {
+        "2612.43347": {
+            "date": "2026-12-27",
+            "title": "Context Before Aggregation: Spatially Aligned Conditioning for Ultra-High-Resolution Object Detection",
+            "authors": "Changbai Li et.al.",
+            "arxiv_id": "2612.43347",
+            "pdf_url": "https://arxiv.org/abs/2612.43347",
+            "translate_url": "https://papers.cool/arxiv/2612.43347",
+            "read_url": "https://hjfy.top/arxiv/2612.43347",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43347",
+            "code_url": null
+        }
+    },
+    "Semantic Segmentation": {
+        "2612.43317": {
+            "date": "2026-12-27",
+            "title": "Scene-SSM: A World-Anchored State Space Memory for Streaming LiDAR Semantic Segmentation",
+            "authors": "Sheng-Wei Chan et.al.",
+            "arxiv_id": "2612.43317",
+            "pdf_url": "https://arxiv.org/abs/2612.43317",
+            "translate_url": "https://papers.cool/arxiv/2612.43317",
+            "read_url": "https://hjfy.top/arxiv/2612.43317",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43317",
+            "code_url": null
+        }
+    },
+    "Action Recognition": {
+        "2612.43522": {
+            "date": "2026-12-27",
+            "title": "Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?",
+            "authors": "Dongsik Yoon et.al.",
+            "arxiv_id": "2612.43522",
+            "pdf_url": "https://arxiv.org/abs/2612.43522",
+            "translate_url": "https://papers.cool/arxiv/2612.43522",
+            "read_url": "https://hjfy.top/arxiv/2612.43522",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43522",
+            "code_url": null
+        },
+        "2612.43256": {
+            "date": "2026-12-27",
+            "title": "Use, Fuse, but Reduce: Low-Parametric Range-Doppler and Range-Angle Feature Fusion for mmWave Hand Gesture Recognition",
+            "authors": "Gaurav Jaswal et.al.",
+            "arxiv_id": "2612.43256",
+            "pdf_url": "https://arxiv.org/abs/2612.43256",
+            "translate_url": "https://papers.cool/arxiv/2612.43256",
+            "read_url": "https://hjfy.top/arxiv/2612.43256",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43256",
+            "code_url": null
+        }
+    },
+    "Pose Estimation": {
+        "2612.43193": {
+            "date": "2026-12-27",
+            "title": "Auto-6DPose: Zero-Shot Object Pose Estimation across Views and Modalities",
+            "authors": "Shouzhi Zhao et.al.",
+            "arxiv_id": "2612.43193",
+            "pdf_url": "https://arxiv.org/abs/2612.43193",
+            "translate_url": "https://papers.cool/arxiv/2612.43193",
+            "read_url": "https://hjfy.top/arxiv/2612.43193",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43193",
+            "code_url": null
+        }
+    },
+    "Image Generation": {
+        "2612.43471": {
+            "date": "2026-12-27",
+            "title": "LumiOmini: Spatially-Grounded Interactive Lighting Editing for Indoor Images",
+            "authors": "Jiahao Niu et.al.",
+            "arxiv_id": "2612.43471",
+            "pdf_url": "https://arxiv.org/abs/2612.43471",
+            "translate_url": "https://papers.cool/arxiv/2612.43471",
+            "read_url": "https://hjfy.top/arxiv/2612.43471",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43471",
+            "code_url": null
+        },
+        "2612.43416": {
+            "date": "2026-12-27",
+            "title": "A patch-based adversarial wall model for large-eddy simulation of separated flows",
+            "authors": "Takumi Endo et.al.",
+            "arxiv_id": "2612.43416",
+            "pdf_url": "https://arxiv.org/abs/2612.43416",
+            "translate_url": "https://papers.cool/arxiv/2612.43416",
+            "read_url": "https://hjfy.top/arxiv/2612.43416",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43416",
+            "code_url": null
+        },
+        "2612.43233": {
+            "date": "2026-12-27",
+            "title": "Relative-Margin Reward for Candidate-set Ranking in Text-to-Image Generation",
+            "authors": "Jianqun Zhou et.al.",
+            "arxiv_id": "2612.43233",
+            "pdf_url": "https://arxiv.org/abs/2612.43233",
+            "translate_url": "https://papers.cool/arxiv/2612.43233",
+            "read_url": "https://hjfy.top/arxiv/2612.43233",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43233",
+            "code_url": null
+        }
+    },
+    "Scene Understanding": {
+        "2612.43410": {
+            "date": "2026-12-27",
+            "title": "Human-Scene Graph: Agentic Body-Aware Spatial Reasoning",
+            "authors": "Miroslav Purkrabek et.al.",
+            "arxiv_id": "2612.43410",
+            "pdf_url": "https://arxiv.org/abs/2612.43410",
+            "translate_url": "https://papers.cool/arxiv/2612.43410",
+            "read_url": "https://hjfy.top/arxiv/2612.43410",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43410",
+            "code_url": null
+        },
+        "2612.43132": {
+            "date": "2026-12-27",
+            "title": "VGN: Value-Guided Navigation from RGB for Robot Motion Planning",
+            "authors": "Md. Al-Masrur Khan et.al.",
+            "arxiv_id": "2612.43132",
+            "pdf_url": "https://arxiv.org/abs/2612.43132",
+            "translate_url": "https://papers.cool/arxiv/2612.43132",
+            "read_url": "https://hjfy.top/arxiv/2612.43132",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43132",
+            "code_url": null
+        }
+    },
+    "Multimodal": {
+        "2612.43540": {
+            "date": "2026-12-27",
+            "title": "What Do Correct Answers Reveal About Multi-Hop Visual Reasoning? A Controlled Benchmark with Verifiable Intermediate States",
+            "authors": "Junhao Zhang et.al.",
+            "arxiv_id": "2612.43540",
+            "pdf_url": "https://arxiv.org/abs/2612.43540",
+            "translate_url": "https://papers.cool/arxiv/2612.43540",
+            "read_url": "https://hjfy.top/arxiv/2612.43540",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43540",
+            "code_url": null
+        },
+        "2612.43536": {
+            "date": "2026-12-27",
+            "title": "Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?",
+            "authors": "Xiangjie Sui et.al.",
+            "arxiv_id": "2612.43536",
+            "pdf_url": "https://arxiv.org/abs/2612.43536",
+            "translate_url": "https://papers.cool/arxiv/2612.43536",
+            "read_url": "https://hjfy.top/arxiv/2612.43536",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43536",
+            "code_url": null
+        },
+        "2612.43463": {
+            "date": "2026-12-27",
+            "title": "RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions",
+            "authors": "Zhipeng Chen et.al.",
+            "arxiv_id": "2612.43463",
+            "pdf_url": "https://arxiv.org/abs/2612.43463",
+            "translate_url": "https://papers.cool/arxiv/2612.43463",
+            "read_url": "https://hjfy.top/arxiv/2612.43463",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43463",
+            "code_url": null
+        },
+        "2612.43446": {
+            "date": "2026-12-27",
+            "title": "Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions",
+            "authors": "Minsu Oh et.al.",
+            "arxiv_id": "2612.43446",
+            "pdf_url": "https://arxiv.org/abs/2612.43446",
+            "translate_url": "https://papers.cool/arxiv/2612.43446",
+            "read_url": "https://hjfy.top/arxiv/2612.43446",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43446",
+            "code_url": null
+        },
+        "2612.43411": {
+            "date": "2026-12-27",
+            "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+            "authors": "Zeyu Guo et.al.",
+            "arxiv_id": "2612.43411",
+            "pdf_url": "https://arxiv.org/abs/2612.43411",
+            "translate_url": "https://papers.cool/arxiv/2612.43411",
+            "read_url": "https://hjfy.top/arxiv/2612.43411",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43411",
+            "code_url": null
+        },
+        "2612.43296": {
+            "date": "2026-12-27",
+            "title": "Does Visual Feedback Correct the Referent or Refine the Box? Matched Tests of Second-Pass Grounding in Vision-Language Models",
+            "authors": "Yingxin Jia et.al.",
+            "arxiv_id": "2612.43296",
+            "pdf_url": "https://arxiv.org/abs/2612.43296",
+            "translate_url": "https://papers.cool/arxiv/2612.43296",
+            "read_url": "https://hjfy.top/arxiv/2612.43296",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43296",
+            "code_url": null
+        },
+        "2612.43271": {
+            "date": "2026-12-27",
+            "title": "Q-Dual: Decoupled Fast-Slow Visual Reinforcement Learning for Image Quality Assessment",
+            "authors": "Long Tang et.al.",
+            "arxiv_id": "2612.43271",
+            "pdf_url": "https://arxiv.org/abs/2612.43271",
+            "translate_url": "https://papers.cool/arxiv/2612.43271",
+            "read_url": "https://hjfy.top/arxiv/2612.43271",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43271",
+            "code_url": null
+        },
+        "2612.43191": {
+            "date": "2026-12-27",
+            "title": "RFlash: Fast and Effective Visual Rewards via Parallel Question Answering",
+            "authors": "Fukang Li et.al.",
+            "arxiv_id": "2612.43191",
+            "pdf_url": "https://arxiv.org/abs/2612.43191",
+            "translate_url": "https://papers.cool/arxiv/2612.43191",
+            "read_url": "https://hjfy.top/arxiv/2612.43191",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43191",
+            "code_url": null
+        }
+    },
+    "Anomaly Detection": {
+        "2612.44006": {
+            "date": "2026-12-27",
+            "title": "DOCENT: Don't-Care States-Enhanced Digital Compute-in-Memory for Efficient Ternary Neural Network Acceleration",
+            "authors": "Mahmudul Hasan et.al.",
+            "arxiv_id": "2612.44006",
+            "pdf_url": "https://arxiv.org/abs/2612.44006",
+            "translate_url": "https://papers.cool/arxiv/2612.44006",
+            "read_url": "https://hjfy.top/arxiv/2612.44006",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.44006",
+            "code_url": null
+        }
+    },
+    "Diffusion Models": {
+        "2612.43498": {
+            "date": "2026-12-27",
+            "title": "Learning to sample: generative models for complex statistical physics systems",
+            "authors": "Luca Maria Del Bono et.al.",
+            "arxiv_id": "2612.43498",
+            "pdf_url": "https://arxiv.org/abs/2612.43498",
+            "translate_url": "https://papers.cool/arxiv/2612.43498",
+            "read_url": "https://hjfy.top/arxiv/2612.43498",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43498",
+            "code_url": null
+        },
+        "2612.43488": {
+            "date": "2026-12-27",
+            "title": "BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching",
+            "authors": "Andrea Protani et.al.",
+            "arxiv_id": "2612.43488",
+            "pdf_url": "https://arxiv.org/abs/2612.43488",
+            "translate_url": "https://papers.cool/arxiv/2612.43488",
+            "read_url": "https://hjfy.top/arxiv/2612.43488",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43488",
+            "code_url": null
+        },
+        "2612.43481": {
+            "date": "2026-12-27",
+            "title": "Off-Support Geometry of Few-Step Diffusion and Flow Matching",
+            "authors": "Ziqi Zhao et.al.",
+            "arxiv_id": "2612.43481",
+            "pdf_url": "https://arxiv.org/abs/2612.43481",
+            "translate_url": "https://papers.cool/arxiv/2612.43481",
+            "read_url": "https://hjfy.top/arxiv/2612.43481",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43481",
+            "code_url": null
+        },
+        "2612.43352": {
+            "date": "2026-12-27",
+            "title": "DRF: Deterministic Residual Flow for Few-Step Pansharpening",
+            "authors": "Shiqi Cao et.al.",
+            "arxiv_id": "2612.43352",
+            "pdf_url": "https://arxiv.org/abs/2612.43352",
+            "translate_url": "https://papers.cool/arxiv/2612.43352",
+            "read_url": "https://hjfy.top/arxiv/2612.43352",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43352",
+            "code_url": null
+        },
+        "2612.43276": {
+            "date": "2026-12-27",
+            "title": "SynthASD: Synthetic Data Generation and Selection for Anomalous Sound Detection",
+            "authors": "Wenrui Liang et.al.",
+            "arxiv_id": "2612.43276",
+            "pdf_url": "https://arxiv.org/abs/2612.43276",
+            "translate_url": "https://papers.cool/arxiv/2612.43276",
+            "read_url": "https://hjfy.top/arxiv/2612.43276",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43276",
+            "code_url": null
+        },
+        "2612.43229": {
+            "date": "2026-12-27",
+            "title": "Crystal Topology as a Prior for Generative Materials Design",
+            "authors": "Rundong Yao et.al.",
+            "arxiv_id": "2612.43229",
+            "pdf_url": "https://arxiv.org/abs/2612.43229",
+            "translate_url": "https://papers.cool/arxiv/2612.43229",
+            "read_url": "https://hjfy.top/arxiv/2612.43229",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43229",
+            "code_url": null
+        },
+        "2612.43142": {
+            "date": "2026-12-27",
+            "title": "LaRenderer: Latent-Space Rendering for Physically-Based Scene Representation",
+            "authors": "Sicheng Zhou et.al.",
+            "arxiv_id": "2612.43142",
+            "pdf_url": "https://arxiv.org/abs/2612.43142",
+            "translate_url": "https://papers.cool/arxiv/2612.43142",
+            "read_url": "https://hjfy.top/arxiv/2612.43142",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43142",
+            "code_url": null
+        }
+    },
+    "Video Understanding": {
+        "2612.43487": {
+            "date": "2026-12-27",
+            "title": "Learning to Correct Attention Output for Key-Value Cache Merging",
+            "authors": "Yiping Ji et.al.",
+            "arxiv_id": "2612.43487",
+            "pdf_url": "https://arxiv.org/abs/2612.43487",
+            "translate_url": "https://papers.cool/arxiv/2612.43487",
+            "read_url": "https://hjfy.top/arxiv/2612.43487",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43487",
+            "code_url": null
+        },
+        "2612.43412": {
+            "date": "2026-12-27",
+            "title": "Structure-Constrained Low-Rank Temporal Modeling for Efficient 4D Reconstruction",
+            "authors": "Guangli Hu et.al.",
+            "arxiv_id": "2612.43412",
+            "pdf_url": "https://arxiv.org/abs/2612.43412",
+            "translate_url": "https://papers.cool/arxiv/2612.43412",
+            "read_url": "https://hjfy.top/arxiv/2612.43412",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43412",
+            "code_url": null
+        },
+        "2612.43334": {
+            "date": "2026-12-27",
+            "title": "ResKV-Tree: Residual KV-Caching Tree For Streaming Video Understanding",
+            "authors": "Qizhong Tan et.al.",
+            "arxiv_id": "2612.43334",
+            "pdf_url": "https://arxiv.org/abs/2612.43334",
+            "translate_url": "https://papers.cool/arxiv/2612.43334",
+            "read_url": "https://hjfy.top/arxiv/2612.43334",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43334",
+            "code_url": null
+        },
+        "2612.43285": {
+            "date": "2026-12-27",
+            "title": "Subject-Consistent Multi-Shot Video Generation via Condition Selection",
+            "authors": "Kaixin Shen et.al.",
+            "arxiv_id": "2612.43285",
+            "pdf_url": "https://arxiv.org/abs/2612.43285",
+            "translate_url": "https://papers.cool/arxiv/2612.43285",
+            "read_url": "https://hjfy.top/arxiv/2612.43285",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43285",
+            "code_url": null
+        },
+        "2612.43136": {
+            "date": "2026-12-27",
+            "title": "Use Multi-Eyes: Enhancing Video Large Language Models for Multi-View Collaborative Streaming Reasoning",
+            "authors": "Xiaohe Li et.al.",
+            "arxiv_id": "2612.43136",
+            "pdf_url": "https://arxiv.org/abs/2612.43136",
+            "translate_url": "https://papers.cool/arxiv/2612.43136",
+            "read_url": "https://hjfy.top/arxiv/2612.43136",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43136",
+            "code_url": null
+        }
+    },
+    "World Models": {
+        "2612.43532": {
+            "date": "2026-12-27",
+            "title": "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+            "authors": "Jiawei Gu et.al.",
+            "arxiv_id": "2612.43532",
+            "pdf_url": "https://arxiv.org/abs/2612.43532",
+            "translate_url": "https://papers.cool/arxiv/2612.43532",
+            "read_url": "https://hjfy.top/arxiv/2612.43532",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43532",
+            "code_url": null
+        },
+        "2612.43513": {
+            "date": "2026-12-27",
+            "title": "Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning",
+            "authors": "Ashkan Jelodar et.al.",
+            "arxiv_id": "2612.43513",
+            "pdf_url": "https://arxiv.org/abs/2612.43513",
+            "translate_url": "https://papers.cool/arxiv/2612.43513",
+            "read_url": "https://hjfy.top/arxiv/2612.43513",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43513",
+            "code_url": null
+        },
+        "2612.43483": {
+            "date": "2026-12-27",
+            "title": "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
+            "authors": "Zhongping Ji et.al.",
+            "arxiv_id": "2612.43483",
+            "pdf_url": "https://arxiv.org/abs/2612.43483",
+            "translate_url": "https://papers.cool/arxiv/2612.43483",
+            "read_url": "https://hjfy.top/arxiv/2612.43483",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43483",
+            "code_url": null
+        },
+        "2612.43389": {
+            "date": "2026-12-27",
+            "title": "Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding",
+            "authors": "Yuxuan Cai et.al.",
+            "arxiv_id": "2612.43389",
+            "pdf_url": "https://arxiv.org/abs/2612.43389",
+            "translate_url": "https://papers.cool/arxiv/2612.43389",
+            "read_url": "https://hjfy.top/arxiv/2612.43389",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43389",
+            "code_url": null
+        },
+        "2612.43373": {
+            "date": "2026-12-27",
+            "title": "The relaxed stochastic maximum principle for partially observed mean-field systems with regime switching",
+            "authors": "Javad Asadzade et.al.",
+            "arxiv_id": "2612.43373",
+            "pdf_url": "https://arxiv.org/abs/2612.43373",
+            "translate_url": "https://papers.cool/arxiv/2612.43373",
+            "read_url": "https://hjfy.top/arxiv/2612.43373",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43373",
+            "code_url": null
+        },
+        "2612.43281": {
+            "date": "2026-12-27",
+            "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+            "authors": "Benedikt Schink et.al.",
+            "arxiv_id": "2612.43281",
+            "pdf_url": "https://arxiv.org/abs/2612.43281",
+            "translate_url": "https://papers.cool/arxiv/2612.43281",
+            "read_url": "https://hjfy.top/arxiv/2612.43281",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43281",
+            "code_url": null
+        },
+        "2612.43260": {
+            "date": "2026-12-27",
+            "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+            "authors": "Yibiao Hu et.al.",
+            "arxiv_id": "2612.43260",
+            "pdf_url": "https://arxiv.org/abs/2612.43260",
+            "translate_url": "https://papers.cool/arxiv/2612.43260",
+            "read_url": "https://hjfy.top/arxiv/2612.43260",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43260",
+            "code_url": null
+        },
+        "2612.43238": {
+            "date": "2026-12-27",
+            "title": "NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris",
+            "authors": "Kenta Iizuka et.al.",
+            "arxiv_id": "2612.43238",
+            "pdf_url": "https://arxiv.org/abs/2612.43238",
+            "translate_url": "https://papers.cool/arxiv/2612.43238",
+            "read_url": "https://hjfy.top/arxiv/2612.43238",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43238",
+            "code_url": null
+        },
+        "2612.43129": {
+            "date": "2026-12-27",
+            "title": "Well-posedness problem of anisotropic ultra-parabolic equations",
+            "authors": "Huashui Zhan et.al.",
+            "arxiv_id": "2612.43129",
+            "pdf_url": "https://arxiv.org/abs/2612.43129",
+            "translate_url": "https://papers.cool/arxiv/2612.43129",
+            "read_url": "https://hjfy.top/arxiv/2612.43129",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43129",
+            "code_url": null
+        },
+        "2612.43096": {
+            "date": "2026-12-27",
+            "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+            "authors": "Yan Gong et.al.",
+            "arxiv_id": "2612.43096",
+            "pdf_url": "https://arxiv.org/abs/2612.43096",
+            "translate_url": "https://papers.cool/arxiv/2612.43096",
+            "read_url": "https://hjfy.top/arxiv/2612.43096",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43096",
+            "code_url": null
+        }
+    },
+    "AI Safety": {
+        "2612.43533": {
+            "date": "2026-12-27",
+            "title": "Discounted domination and the limit points of its thresholds",
+            "authors": "Julian Allagan et.al.",
+            "arxiv_id": "2612.43533",
+            "pdf_url": "https://arxiv.org/abs/2612.43533",
+            "translate_url": "https://papers.cool/arxiv/2612.43533",
+            "read_url": "https://hjfy.top/arxiv/2612.43533",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43533",
+            "code_url": null
+        },
+        "2612.43515": {
+            "date": "2026-12-27",
+            "title": "Concentration, nondegeneracy, and local uniqueness for a slightly subcritical weighted biharmonic problem",
+            "authors": "Shengbing Deng et.al.",
+            "arxiv_id": "2612.43515",
+            "pdf_url": "https://arxiv.org/abs/2612.43515",
+            "translate_url": "https://papers.cool/arxiv/2612.43515",
+            "read_url": "https://hjfy.top/arxiv/2612.43515",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43515",
+            "code_url": null
+        },
+        "2612.43493": {
+            "date": "2026-12-27",
+            "title": "PolarityVQA: A Diagnostic Benchmark and Reliability-Aware Protocol for Multi-Object Attribute Binding in Text-to-Image Evaluation",
+            "authors": "Jihyun Yu et.al.",
+            "arxiv_id": "2612.43493",
+            "pdf_url": "https://arxiv.org/abs/2612.43493",
+            "translate_url": "https://papers.cool/arxiv/2612.43493",
+            "read_url": "https://hjfy.top/arxiv/2612.43493",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43493",
+            "code_url": null
+        },
+        "2612.43490": {
+            "date": "2026-12-27",
+            "title": "Matroid Valuations and the Geometry of Cyclic Flats",
+            "authors": "Miao Wang et.al.",
+            "arxiv_id": "2612.43490",
+            "pdf_url": "https://arxiv.org/abs/2612.43490",
+            "translate_url": "https://papers.cool/arxiv/2612.43490",
+            "read_url": "https://hjfy.top/arxiv/2612.43490",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43490",
+            "code_url": null
+        },
+        "2612.43479": {
+            "date": "2026-12-27",
+            "title": "0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch",
+            "authors": "Yu Zhou et.al.",
+            "arxiv_id": "2612.43479",
+            "pdf_url": "https://arxiv.org/abs/2612.43479",
+            "translate_url": "https://papers.cool/arxiv/2612.43479",
+            "read_url": "https://hjfy.top/arxiv/2612.43479",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43479",
+            "code_url": null
+        },
+        "2612.43460": {
+            "date": "2026-12-27",
+            "title": "Linear convergence and cycle complexity of safeguarded almost cyclic two-coordinate descent under quadratic growth",
+            "authors": "Jongkyu Lee et.al.",
+            "arxiv_id": "2612.43460",
+            "pdf_url": "https://arxiv.org/abs/2612.43460",
+            "translate_url": "https://papers.cool/arxiv/2612.43460",
+            "read_url": "https://hjfy.top/arxiv/2612.43460",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43460",
+            "code_url": null
+        },
+        "2612.43445": {
+            "date": "2026-12-27",
+            "title": "Multiband Signal Reconstruction under Flexible MIMO Sampling with Error and Stability Analysis",
+            "authors": "Chenye Lin et.al.",
+            "arxiv_id": "2612.43445",
+            "pdf_url": "https://arxiv.org/abs/2612.43445",
+            "translate_url": "https://papers.cool/arxiv/2612.43445",
+            "read_url": "https://hjfy.top/arxiv/2612.43445",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43445",
+            "code_url": null
+        },
+        "2612.43442": {
+            "date": "2026-12-27",
+            "title": "Finding largest convex and empty convex subsets in near-quadratic time",
+            "authors": "Shucheng Chi et.al.",
+            "arxiv_id": "2612.43442",
+            "pdf_url": "https://arxiv.org/abs/2612.43442",
+            "translate_url": "https://papers.cool/arxiv/2612.43442",
+            "read_url": "https://hjfy.top/arxiv/2612.43442",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43442",
+            "code_url": null
+        },
+        "2612.43436": {
+            "date": "2026-12-27",
+            "title": "GRPO-MMS: A Cross-Generator Benchmark and Multi-Granularity Reward Learning for Multimodal Scam Detection",
+            "authors": "Zhengchao Huang et.al.",
+            "arxiv_id": "2612.43436",
+            "pdf_url": "https://arxiv.org/abs/2612.43436",
+            "translate_url": "https://papers.cool/arxiv/2612.43436",
+            "read_url": "https://hjfy.top/arxiv/2612.43436",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43436",
+            "code_url": null
+        },
+        "2612.43398": {
+            "date": "2026-12-27",
+            "title": "Finite-dimensional Non-commutative Centrally Essential Algebras of Small dimensions over Fields: Structure and Complete Classification",
+            "authors": "Adel Abyzov et.al.",
+            "arxiv_id": "2612.43398",
+            "pdf_url": "https://arxiv.org/abs/2612.43398",
+            "translate_url": "https://papers.cool/arxiv/2612.43398",
+            "read_url": "https://hjfy.top/arxiv/2612.43398",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43398",
+            "code_url": null
+        },
+        "2612.43361": {
+            "date": "2026-12-27",
+            "title": "One-sided density and infinite product sets in countable groups",
+            "authors": "Jinfeng Liu et.al.",
+            "arxiv_id": "2612.43361",
+            "pdf_url": "https://arxiv.org/abs/2612.43361",
+            "translate_url": "https://papers.cool/arxiv/2612.43361",
+            "read_url": "https://hjfy.top/arxiv/2612.43361",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43361",
+            "code_url": null
+        },
+        "2612.43291": {
+            "date": "2026-12-27",
+            "title": "Covering lemmas for multiparameter flag settings",
+            "authors": "Michael G. Cowling et.al.",
+            "arxiv_id": "2612.43291",
+            "pdf_url": "https://arxiv.org/abs/2612.43291",
+            "translate_url": "https://papers.cool/arxiv/2612.43291",
+            "read_url": "https://hjfy.top/arxiv/2612.43291",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43291",
+            "code_url": null
+        },
+        "2612.43262": {
+            "date": "2026-12-27",
+            "title": "Diameter collapse of nearly Einstein 4-manifolds",
+            "authors": "Benjy Firester et.al.",
+            "arxiv_id": "2612.43262",
+            "pdf_url": "https://arxiv.org/abs/2612.43262",
+            "translate_url": "https://papers.cool/arxiv/2612.43262",
+            "read_url": "https://hjfy.top/arxiv/2612.43262",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43262",
+            "code_url": null
+        },
+        "2612.43247": {
+            "date": "2026-12-27",
+            "title": "SciEnv-Paper: Scaling Verifiable Scientific Environments from 10K+ Top-Tier Papers with Paired Code and Data",
+            "authors": "Yuting Shao et.al.",
+            "arxiv_id": "2612.43247",
+            "pdf_url": "https://arxiv.org/abs/2612.43247",
+            "translate_url": "https://papers.cool/arxiv/2612.43247",
+            "read_url": "https://hjfy.top/arxiv/2612.43247",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43247",
+            "code_url": null
+        },
+        "2612.43224": {
+            "date": "2026-12-27",
+            "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
+            "authors": "Zihao Lv et.al.",
+            "arxiv_id": "2612.43224",
+            "pdf_url": "https://arxiv.org/abs/2612.43224",
+            "translate_url": "https://papers.cool/arxiv/2612.43224",
+            "read_url": "https://hjfy.top/arxiv/2612.43224",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43224",
+            "code_url": null
+        },
+        "2612.43204": {
+            "date": "2026-12-27",
+            "title": "Anti-Ramsey Theory for the Equation $x_1+x_2+\\cdots +x_{m-1}+c=x_m$",
+            "authors": "Monu Moun et.al.",
+            "arxiv_id": "2612.43204",
+            "pdf_url": "https://arxiv.org/abs/2612.43204",
+            "translate_url": "https://papers.cool/arxiv/2612.43204",
+            "read_url": "https://hjfy.top/arxiv/2612.43204",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43204",
+            "code_url": null
+        },
+        "2612.43180": {
+            "date": "2026-12-27",
+            "title": "The full-measure Erd\u0151s similarity conjecture for perfect sets",
+            "authors": "Alexia Yavicoli et.al.",
+            "arxiv_id": "2612.43180",
+            "pdf_url": "https://arxiv.org/abs/2612.43180",
+            "translate_url": "https://papers.cool/arxiv/2612.43180",
+            "read_url": "https://hjfy.top/arxiv/2612.43180",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43180",
+            "code_url": null
+        },
+        "2612.43157": {
+            "date": "2026-12-27",
+            "title": "Data Compression via Coding Agents",
+            "authors": "Yaniv Leviathan et.al.",
+            "arxiv_id": "2612.43157",
+            "pdf_url": "https://arxiv.org/abs/2612.43157",
+            "translate_url": "https://papers.cool/arxiv/2612.43157",
+            "read_url": "https://hjfy.top/arxiv/2612.43157",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43157",
+            "code_url": null
+        },
+        "2612.43143": {
+            "date": "2026-12-27",
+            "title": "Counterexamples to two problems of Lichiardopol on openly disjoint cycles",
+            "authors": "Bin Chen et.al.",
+            "arxiv_id": "2612.43143",
+            "pdf_url": "https://arxiv.org/abs/2612.43143",
+            "translate_url": "https://papers.cool/arxiv/2612.43143",
+            "read_url": "https://hjfy.top/arxiv/2612.43143",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43143",
+            "code_url": null
+        },
+        "2612.43126": {
+            "date": "2026-12-27",
+            "title": "Cataclysmic Variables and Short-Period White Dwarfs within 150 pc in ZTF",
+            "authors": "Michael M. Shara et.al.",
+            "arxiv_id": "2612.43126",
+            "pdf_url": "https://arxiv.org/abs/2612.43126",
+            "translate_url": "https://papers.cool/arxiv/2612.43126",
+            "read_url": "https://hjfy.top/arxiv/2612.43126",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43126",
+            "code_url": null
+        },
+        "2612.43108": {
+            "date": "2026-12-27",
+            "title": "Reconfiguration of Hamiltonian paths in $d$-dimensional boxes by backbites at one end",
+            "authors": "Albi Kazazi et.al.",
+            "arxiv_id": "2612.43108",
+            "pdf_url": "https://arxiv.org/abs/2612.43108",
+            "translate_url": "https://papers.cool/arxiv/2612.43108",
+            "read_url": "https://hjfy.top/arxiv/2612.43108",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43108",
+            "code_url": null
+        },
+        "2612.43102": {
+            "date": "2026-12-27",
+            "title": "Limits on Linear-Optical Qudit Fusion with Minimal Ancillas",
+            "authors": "G\u00f6zde \u00dcst\u00fcn et.al.",
+            "arxiv_id": "2612.43102",
+            "pdf_url": "https://arxiv.org/abs/2612.43102",
+            "translate_url": "https://papers.cool/arxiv/2612.43102",
+            "read_url": "https://hjfy.top/arxiv/2612.43102",
+            "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.43102",
+            "code_url": null
+        }
+    }
+}

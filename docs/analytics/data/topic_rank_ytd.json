@@ -16,12 +16,12 @@
   },
   {
     "topic": "Image Generation",
-    "count": 977,
+    "count": 980,
     "rank": 4
   },
   {
     "topic": "Anomaly Detection",
-    "count": 472,
+    "count": 473,
     "rank": 5
   },
   {
@@ -31,7 +31,7 @@
   },
   {
     "topic": "Object Detection",
-    "count": 430,
+    "count": 431,
     "rank": 7
   },
   {
@@ -41,7 +41,7 @@
   },
   {
     "topic": "Semantic Segmentation",
-    "count": 377,
+    "count": 378,
     "rank": 9
   },
   {
@@ -51,17 +51,17 @@
   },
   {
     "topic": "Pose Estimation",
-    "count": 225,
+    "count": 226,
     "rank": 11
   },
   {
     "topic": "Scene Understanding",
-    "count": 186,
+    "count": 188,
     "rank": 12
   },
   {
     "topic": "Diffusion Models",
-    "count": 166,
+    "count": 173,
     "rank": 13
   },
   {
@@ -71,7 +71,7 @@
   },
   {
     "topic": "Action Recognition",
-    "count": 134,
+    "count": 136,
     "rank": 15
   },
   {
@@ -81,12 +81,12 @@
   },
   {
     "topic": "Video Understanding",
-    "count": 118,
+    "count": 123,
     "rank": 17
   },
   {
     "topic": "Multimodal",
-    "count": 109,
+    "count": 117,
     "rank": 18
   },
   {

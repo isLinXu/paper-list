@@ -1,5 +1,10 @@
 [
   {
+    "topic": "AI Safety",
+    "date": "2026-12-27",
+    "count": 22
+  },
+  {
     "topic": "Action Recognition",
     "date": "2024-02-12",
     "count": 1
@@ -2863,6 +2868,11 @@
     "topic": "Action Recognition",
     "date": "2026-04-30",
     "count": 6
+  },
+  {
+    "topic": "Action Recognition",
+    "date": "2026-12-27",
+    "count": 2
   },
   {
     "topic": "Anomaly Detection",
@@ -5978,6 +5988,11 @@
     "topic": "Anomaly Detection",
     "date": "2026-04-09",
     "count": 7
+  },
+  {
+    "topic": "Anomaly Detection",
+    "date": "2026-12-27",
+    "count": 1
   },
   {
     "topic": "Audio Processing",
@@ -15485,6 +15500,11 @@
     "count": 15
   },
   {
+    "topic": "Diffusion Models",
+    "date": "2026-12-27",
+    "count": 7
+  },
+  {
     "topic": "Graph Neural Networks",
     "date": "2024-02-27",
     "count": 2
@@ -21120,6 +21140,11 @@
     "count": 3
   },
   {
+    "topic": "Image Generation",
+    "date": "2026-12-27",
+    "count": 3
+  },
+  {
     "topic": "LLM",
     "date": "2024-02-28",
     "count": 10
@@ -25685,6 +25710,11 @@
     "count": 5
   },
   {
+    "topic": "Multimodal",
+    "date": "2026-12-27",
+    "count": 8
+  },
+  {
     "topic": "Neural Rendering",
     "date": "2026-04-13",
     "count": 9
@@ -28873,6 +28903,11 @@
     "topic": "Object Detection",
     "date": "2026-04-30",
     "count": 2
+  },
+  {
+    "topic": "Object Detection",
+    "date": "2026-12-27",
+    "count": 1
   },
   {
     "topic": "Object Tracking",
@@ -36970,6 +37005,11 @@
     "count": 1
   },
   {
+    "topic": "Pose Estimation",
+    "date": "2026-12-27",
+    "count": 1
+  },
+  {
     "topic": "Reinforcement Learning",
     "date": "2024-02-28",
     "count": 10
@@ -42105,6 +42145,11 @@
     "count": 2
   },
   {
+    "topic": "Scene Understanding",
+    "date": "2026-12-27",
+    "count": 2
+  },
+  {
     "topic": "Semantic Segmentation",
     "date": "2024-02-27",
     "count": 3
@@ -45305,6 +45350,11 @@
     "count": 5
   },
   {
+    "topic": "Semantic Segmentation",
+    "date": "2026-12-27",
+    "count": 1
+  },
+  {
     "topic": "Transfer Learning",
     "date": "2024-02-28",
     "count": 9
@@ -48047,6 +48097,16 @@
   {
     "topic": "Video Understanding",
     "date": "2026-04-30",
+    "count": 10
+  },
+  {
+    "topic": "Video Understanding",
+    "date": "2026-12-27",
+    "count": 5
+  },
+  {
+    "topic": "World Models",
+    "date": "2026-12-27",
     "count": 10
   }
 ]

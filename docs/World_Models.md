@@ -2,9 +2,9 @@
 
 Lane: **Agent & Driving**
 
-Total papers: **67**
+Total papers: **10**
 
-Latest archive month: **2026-12** (67 papers)
+Latest archive month: **2026-12** (10 papers)
 
 Topic neighbors: [← Neural Rendering](Neural_Rendering.md) · [Reinforcement Learning →](Reinforcement_Learning.md)
 
@@ -14,7 +14,7 @@ This page is the monthly archive hub for **World Models**. Start with the latest
 
 ## Monthly Archives
 
-- [2026-12](World_Models/2026-12.md) (67 papers)
+- [2026-12](World_Models/2026-12.md) (10 papers)
 
 <p align=right>(<a href=index.md>back to main</a>)</p>
 
