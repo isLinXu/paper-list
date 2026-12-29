@@ -89,4 +89,6 @@ jobs:
           fi
           git commit -m "ci: daily paper update $(date -u +%Y-%m-%d)"
           git pull --rebase origin main
+          # Recheck against the latest upstream after concurrent updates/rebase.
+          python scripts/validate_archives.py --base origin/main --candidate HEAD
           git push origin HEAD:main
